@@ -1,0 +1,1961 @@
+{
+  "archivo_analizado": "data/instances/I1_electronics_50k.jsonl",
+  "total_resenas": 50000,
+  "total_tokens_limpios": 1391899,
+  "vocabulario_unico_unigramas": 31415,
+  "vocabulario_unico_bigramas": 705039,
+  "tiempo_segundos": 3.26,
+  "chequeo_lexicon_vader": {
+    "resenas_con_al_menos_1_match": 45857,
+    "porcentaje_cobertura": 91.71,
+    "distribucion_predicha": {
+      "positiva": 40805,
+      "negativa": 4919,
+      "neutral": 4276
+    }
+  },
+  "top_unigramas": [
+    [
+      "not",
+      39435
+    ],
+    [
+      "great",
+      15017
+    ],
+    [
+      "one",
+      12164
+    ],
+    [
+      "good",
+      10918
+    ],
+    [
+      "use",
+      10712
+    ],
+    [
+      "like",
+      9382
+    ],
+    [
+      "works",
+      8776
+    ],
+    [
+      "well",
+      8652
+    ],
+    [
+      "would",
+      8203
+    ],
+    [
+      "no",
+      8153
+    ],
+    [
+      "get",
+      7158
+    ],
+    [
+      "work",
+      6750
+    ],
+    [
+      "quality",
+      6641
+    ],
+    [
+      "easy",
+      6381
+    ],
+    [
+      "sound",
+      6246
+    ],
+    [
+      "product",
+      5936
+    ],
+    [
+      "case",
+      5917
+    ],
+    [
+      "price",
+      5607
+    ],
+    [
+      "time",
+      5443
+    ],
+    [
+      "really",
+      5379
+    ],
+    [
+      "love",
+      5183
+    ],
+    [
+      "also",
+      5124
+    ],
+    [
+      "camera",
+      4790
+    ],
+    [
+      "bought",
+      4718
+    ],
+    [
+      "much",
+      4704
+    ],
+    [
+      "nice",
+      4486
+    ],
+    [
+      "even",
+      4242
+    ],
+    [
+      "little",
+      4215
+    ],
+    [
+      "used",
+      4165
+    ],
+    [
+      "better",
+      4114
+    ],
+    [
+      "using",
+      4032
+    ],
+    [
+      "tv",
+      3994
+    ],
+    [
+      "need",
+      3986
+    ],
+    [
+      "cable",
+      3926
+    ],
+    [
+      "back",
+      3905
+    ],
+    [
+      "phone",
+      3620
+    ],
+    [
+      "screen",
+      3610
+    ],
+    [
+      "still",
+      3491
+    ],
+    [
+      "set",
+      3463
+    ],
+    [
+      "battery",
+      3426
+    ],
+    [
+      "got",
+      3370
+    ],
+    [
+      "usb",
+      3309
+    ],
+    [
+      "buy",
+      3295
+    ],
+    [
+      "new",
+      3277
+    ],
+    [
+      "two",
+      3236
+    ],
+    [
+      "could",
+      3173
+    ],
+    [
+      "fit",
+      3099
+    ],
+    [
+      "way",
+      3054
+    ],
+    [
+      "perfect",
+      2999
+    ],
+    [
+      "laptop",
+      2939
+    ],
+    [
+      "first",
+      2937
+    ],
+    [
+      "power",
+      2820
+    ],
+    [
+      "recommend",
+      2819
+    ],
+    [
+      "want",
+      2810
+    ],
+    [
+      "device",
+      2790
+    ],
+    [
+      "small",
+      2781
+    ],
+    [
+      "worked",
+      2752
+    ],
+    [
+      "right",
+      2667
+    ],
+    [
+      "computer",
+      2645
+    ],
+    [
+      "far",
+      2614
+    ],
+    [
+      "made",
+      2575
+    ],
+    [
+      "thing",
+      2568
+    ],
+    [
+      "go",
+      2563
+    ],
+    [
+      "long",
+      2547
+    ],
+    [
+      "enough",
+      2540
+    ],
+    [
+      "light",
+      2527
+    ],
+    [
+      "without",
+      2524
+    ],
+    [
+      "ipad",
+      2491
+    ],
+    [
+      "old",
+      2484
+    ],
+    [
+      "amazon",
+      2471
+    ],
+    [
+      "make",
+      2460
+    ],
+    [
+      "see",
+      2411
+    ],
+    [
+      "put",
+      2411
+    ],
+    [
+      "fine",
+      2400
+    ],
+    [
+      "around",
+      2296
+    ],
+    [
+      "headphones",
+      2291
+    ],
+    [
+      "needed",
+      2259
+    ],
+    [
+      "another",
+      2223
+    ],
+    [
+      "pretty",
+      2218
+    ],
+    [
+      "bit",
+      2217
+    ],
+    [
+      "drive",
+      2204
+    ],
+    [
+      "purchased",
+      2197
+    ],
+    [
+      "best",
+      2190
+    ],
+    [
+      "lot",
+      2154
+    ],
+    [
+      "keyboard",
+      2150
+    ],
+    [
+      "find",
+      2145
+    ],
+    [
+      "unit",
+      2138
+    ],
+    [
+      "since",
+      2128
+    ],
+    [
+      "problem",
+      2121
+    ],
+    [
+      "working",
+      2108
+    ],
+    [
+      "tablet",
+      2069
+    ],
+    [
+      "happy",
+      2068
+    ],
+    [
+      "think",
+      2062
+    ],
+    [
+      "music",
+      2054
+    ],
+    [
+      "hard",
+      2024
+    ],
+    [
+      "sure",
+      2010
+    ],
+    [
+      "cover",
+      2005
+    ],
+    [
+      "know",
+      1969
+    ],
+    [
+      "plug",
+      1967
+    ],
+    [
+      "charge",
+      1948
+    ],
+    [
+      "able",
+      1919
+    ],
+    [
+      "seems",
+      1919
+    ],
+    [
+      "perfectly",
+      1916
+    ],
+    [
+      "many",
+      1909
+    ],
+    [
+      "something",
+      1905
+    ],
+    [
+      "video",
+      1903
+    ],
+    [
+      "cord",
+      1898
+    ],
+    [
+      "everything",
+      1887
+    ],
+    [
+      "years",
+      1880
+    ],
+    [
+      "never",
+      1880
+    ],
+    [
+      "size",
+      1872
+    ],
+    [
+      "looking",
+      1841
+    ],
+    [
+      "however",
+      1832
+    ],
+    [
+      "though",
+      1825
+    ],
+    [
+      "keep",
+      1818
+    ],
+    [
+      "money",
+      1809
+    ],
+    [
+      "fits",
+      1797
+    ],
+    [
+      "excellent",
+      1795
+    ],
+    [
+      "take",
+      1794
+    ],
+    [
+      "different",
+      1788
+    ],
+    [
+      "issues",
+      1782
+    ],
+    [
+      "system",
+      1779
+    ],
+    [
+      "going",
+      1775
+    ],
+    [
+      "looks",
+      1747
+    ],
+    [
+      "purchase",
+      1741
+    ],
+    [
+      "last",
+      1731
+    ],
+    [
+      "look",
+      1718
+    ],
+    [
+      "speakers",
+      1710
+    ],
+    [
+      "day",
+      1710
+    ],
+    [
+      "tried",
+      1706
+    ],
+    [
+      "say",
+      1689
+    ],
+    [
+      "card",
+      1687
+    ],
+    [
+      "came",
+      1686
+    ],
+    [
+      "install",
+      1685
+    ],
+    [
+      "ear",
+      1681
+    ],
+    [
+      "fast",
+      1668
+    ],
+    [
+      "box",
+      1664
+    ],
+    [
+      "side",
+      1660
+    ],
+    [
+      "speaker",
+      1660
+    ],
+    [
+      "every",
+      1657
+    ],
+    [
+      "remote",
+      1656
+    ],
+    [
+      "picture",
+      1636
+    ],
+    [
+      "months",
+      1633
+    ],
+    [
+      "makes",
+      1625
+    ],
+    [
+      "easily",
+      1625
+    ],
+    [
+      "home",
+      1591
+    ],
+    [
+      "high",
+      1588
+    ],
+    [
+      "getting",
+      1584
+    ],
+    [
+      "big",
+      1552
+    ],
+    [
+      "bag",
+      1552
+    ]
+  ],
+  "top_bigramas": [
+    [
+      "works great",
+      2305
+    ],
+    [
+      "not work",
+      1688
+    ],
+    [
+      "works well",
+      1482
+    ],
+    [
+      "sound quality",
+      1318
+    ],
+    [
+      "easy use",
+      1108
+    ],
+    [
+      "great product",
+      901
+    ],
+    [
+      "battery life",
+      901
+    ],
+    [
+      "easy install",
+      796
+    ],
+    [
+      "would not",
+      791
+    ],
+    [
+      "not get",
+      778
+    ],
+    [
+      "highly recommend",
+      737
+    ],
+    [
+      "great price",
+      724
+    ],
+    [
+      "well made",
+      701
+    ],
+    [
+      "good quality",
+      699
+    ],
+    [
+      "not use",
+      671
+    ],
+    [
+      "not know",
+      663
+    ],
+    [
+      "not even",
+      660
+    ],
+    [
+      "much better",
+      656
+    ],
+    [
+      "not sure",
+      639
+    ],
+    [
+      "easy set",
+      589
+    ],
+    [
+      "no issues",
+      584
+    ],
+    [
+      "would recommend",
+      577
+    ],
+    [
+      "not want",
+      573
+    ],
+    [
+      "work well",
+      562
+    ],
+    [
+      "not like",
+      556
+    ],
+    [
+      "really like",
+      528
+    ],
+    [
+      "make sure",
+      528
+    ],
+    [
+      "no problems",
+      520
+    ],
+    [
+      "works fine",
+      515
+    ],
+    [
+      "not really",
+      510
+    ],
+    [
+      "customer service",
+      502
+    ],
+    [
+      "not need",
+      485
+    ],
+    [
+      "not fit",
+      482
+    ],
+    [
+      "good price",
+      465
+    ],
+    [
+      "not good",
+      449
+    ],
+    [
+      "works perfectly",
+      438
+    ],
+    [
+      "work great",
+      435
+    ],
+    [
+      "not buy",
+      434
+    ],
+    [
+      "year old",
+      430
+    ],
+    [
+      "hard drive",
+      428
+    ],
+    [
+      "worked great",
+      428
+    ],
+    [
+      "not recommend",
+      425
+    ],
+    [
+      "high quality",
+      425
+    ],
+    [
+      "good product",
+      424
+    ],
+    [
+      "even though",
+      423
+    ],
+    [
+      "could not",
+      419
+    ],
+    [
+      "great sound",
+      408
+    ],
+    [
+      "not much",
+      398
+    ],
+    [
+      "no longer",
+      392
+    ],
+    [
+      "usb port",
+      388
+    ],
+    [
+      "long time",
+      387
+    ],
+    [
+      "pretty good",
+      381
+    ],
+    [
+      "screen protector",
+      374
+    ],
+    [
+      "would buy",
+      368
+    ],
+    [
+      "stopped working",
+      366
+    ],
+    [
+      "picture quality",
+      363
+    ],
+    [
+      "sd card",
+      357
+    ],
+    [
+      "one not",
+      357
+    ],
+    [
+      "not think",
+      349
+    ],
+    [
+      "not great",
+      333
+    ],
+    [
+      "great value",
+      312
+    ],
+    [
+      "worked well",
+      310
+    ],
+    [
+      "not bad",
+      306
+    ],
+    [
+      "looks like",
+      305
+    ],
+    [
+      "not come",
+      302
+    ],
+    [
+      "really not",
+      301
+    ],
+    [
+      "every time",
+      301
+    ],
+    [
+      "great quality",
+      296
+    ],
+    [
+      "another one",
+      294
+    ],
+    [
+      "no complaints",
+      293
+    ],
+    [
+      "good sound",
+      292
+    ],
+    [
+      "really good",
+      292
+    ],
+    [
+      "no problem",
+      291
+    ],
+    [
+      "happy purchase",
+      288
+    ],
+    [
+      "far good",
+      288
+    ],
+    [
+      "looks great",
+      287
+    ],
+    [
+      "ear buds",
+      286
+    ],
+    [
+      "sound good",
+      280
+    ],
+    [
+      "kindle fire",
+      276
+    ],
+    [
+      "fits perfectly",
+      275
+    ],
+    [
+      "usb ports",
+      274
+    ],
+    [
+      "works like",
+      274
+    ],
+    [
+      "not seem",
+      273
+    ],
+    [
+      "not able",
+      272
+    ],
+    [
+      "sound great",
+      272
+    ],
+    [
+      "quality good",
+      270
+    ],
+    [
+      "new one",
+      268
+    ],
+    [
+      "years ago",
+      268
+    ],
+    [
+      "waste money",
+      263
+    ],
+    [
+      "well not",
+      262
+    ],
+    [
+      "not find",
+      261
+    ],
+    [
+      "macbook pro",
+      261
+    ],
+    [
+      "power supply",
+      260
+    ],
+    [
+      "not worth",
+      259
+    ],
+    [
+      "case not",
+      259
+    ],
+    [
+      "feel like",
+      255
+    ],
+    [
+      "super easy",
+      255
+    ],
+    [
+      "not go",
+      254
+    ],
+    [
+      "good value",
+      249
+    ],
+    [
+      "price point",
+      249
+    ],
+    [
+      "first time",
+      247
+    ],
+    [
+      "price not",
+      247
+    ],
+    [
+      "not big",
+      246
+    ],
+    [
+      "recommend product",
+      246
+    ],
+    [
+      "really nice",
+      246
+    ],
+    [
+      "thought would",
+      244
+    ],
+    [
+      "well worth",
+      244
+    ],
+    [
+      "quality great",
+      243
+    ],
+    [
+      "also not",
+      241
+    ],
+    [
+      "not used",
+      238
+    ],
+    [
+      "build quality",
+      238
+    ],
+    [
+      "great not",
+      235
+    ],
+    [
+      "good not",
+      235
+    ],
+    [
+      "no way",
+      235
+    ],
+    [
+      "last long",
+      232
+    ],
+    [
+      "definitely recommend",
+      232
+    ],
+    [
+      "would definitely",
+      231
+    ],
+    [
+      "first one",
+      230
+    ],
+    [
+      "bought one",
+      230
+    ],
+    [
+      "still not",
+      229
+    ],
+    [
+      "product not",
+      229
+    ],
+    [
+      "pretty much",
+      229
+    ],
+    [
+      "worked fine",
+      229
+    ],
+    [
+      "plug play",
+      225
+    ],
+    [
+      "wi fi",
+      225
+    ],
+    [
+      "light weight",
+      224
+    ],
+    [
+      "not see",
+      223
+    ],
+    [
+      "worked perfectly",
+      223
+    ],
+    [
+      "really well",
+      222
+    ],
+    [
+      "work not",
+      220
+    ],
+    [
+      "cell phone",
+      220
+    ],
+    [
+      "worth money",
+      220
+    ],
+    [
+      "one thing",
+      218
+    ],
+    [
+      "quality not",
+      216
+    ],
+    [
+      "second one",
+      215
+    ],
+    [
+      "usb cable",
+      215
+    ],
+    [
+      "buy another",
+      215
+    ],
+    [
+      "not going",
+      213
+    ],
+    [
+      "seems like",
+      211
+    ],
+    [
+      "recommend anyone",
+      208
+    ],
+    [
+      "perfect fit",
+      208
+    ],
+    [
+      "easy setup",
+      207
+    ],
+    [
+      "brand new",
+      206
+    ],
+    [
+      "would work",
+      204
+    ],
+    [
+      "great little",
+      203
+    ],
+    [
+      "thing not",
+      203
+    ],
+    [
+      "little bit",
+      203
+    ],
+    [
+      "touch screen",
+      202
+    ],
+    [
+      "would like",
+      202
+    ],
+    [
+      "work fine",
+      199
+    ]
+  ],
+  "top_bigramas_not": [
+    [
+      "not work",
+      1688
+    ],
+    [
+      "not get",
+      778
+    ],
+    [
+      "not use",
+      671
+    ],
+    [
+      "not know",
+      663
+    ],
+    [
+      "not even",
+      660
+    ],
+    [
+      "not sure",
+      639
+    ],
+    [
+      "not want",
+      573
+    ],
+    [
+      "not like",
+      556
+    ],
+    [
+      "not really",
+      510
+    ],
+    [
+      "not need",
+      485
+    ],
+    [
+      "not fit",
+      482
+    ],
+    [
+      "not good",
+      449
+    ],
+    [
+      "not buy",
+      434
+    ],
+    [
+      "not recommend",
+      425
+    ],
+    [
+      "not much",
+      398
+    ],
+    [
+      "not think",
+      349
+    ],
+    [
+      "not great",
+      333
+    ],
+    [
+      "not bad",
+      306
+    ],
+    [
+      "not come",
+      302
+    ],
+    [
+      "not seem",
+      273
+    ],
+    [
+      "not able",
+      272
+    ],
+    [
+      "not find",
+      261
+    ],
+    [
+      "not worth",
+      259
+    ],
+    [
+      "not go",
+      254
+    ],
+    [
+      "not big",
+      246
+    ]
+  ],
+  "top_bigramas_no": [
+    [
+      "no issues",
+      584
+    ],
+    [
+      "no problems",
+      520
+    ],
+    [
+      "no longer",
+      392
+    ],
+    [
+      "no complaints",
+      293
+    ],
+    [
+      "no problem",
+      291
+    ],
+    [
+      "no way",
+      235
+    ],
+    [
+      "no matter",
+      187
+    ],
+    [
+      "no need",
+      135
+    ],
+    [
+      "no idea",
+      131
+    ],
+    [
+      "no one",
+      116
+    ],
+    [
+      "no reason",
+      76
+    ],
+    [
+      "no trouble",
+      64
+    ],
+    [
+      "no sound",
+      61
+    ],
+    [
+      "no not",
+      60
+    ],
+    [
+      "no instructions",
+      59
+    ],
+    [
+      "no time",
+      49
+    ],
+    [
+      "no issue",
+      49
+    ],
+    [
+      "no big",
+      49
+    ],
+    [
+      "no good",
+      47
+    ],
+    [
+      "no brainer",
+      45
+    ],
+    [
+      "no luck",
+      44
+    ],
+    [
+      "no exception",
+      38
+    ],
+    [
+      "no real",
+      38
+    ],
+    [
+      "no help",
+      37
+    ],
+    [
+      "no difference",
+      37
+    ]
+  ],
+  "sondeo_aspectos": {
+    "battery": {
+      "resenas_unicas": 6324,
+      "porcentaje_corpus": 12.65,
+      "terminos": [
+        [
+          "battery",
+          2263
+        ],
+        [
+          "power",
+          1900
+        ],
+        [
+          "charge",
+          1530
+        ],
+        [
+          "charging",
+          1094
+        ],
+        [
+          "batteries",
+          923
+        ],
+        [
+          "charger",
+          893
+        ],
+        [
+          "battery life",
+          801
+        ],
+        [
+          "rechargeable",
+          134
+        ],
+        [
+          "usb charging",
+          54
+        ],
+        [
+          "fast charging",
+          49
+        ],
+        [
+          "power bank",
+          32
+        ]
+      ]
+    },
+    "camera": {
+      "resenas_unicas": 5788,
+      "porcentaje_corpus": 11.58,
+      "terminos": [
+        [
+          "camera",
+          2348
+        ],
+        [
+          "video",
+          1338
+        ],
+        [
+          "picture",
+          1306
+        ],
+        [
+          "pictures",
+          728
+        ],
+        [
+          "cameras",
+          579
+        ],
+        [
+          "lens",
+          579
+        ],
+        [
+          "photos",
+          511
+        ],
+        [
+          "photo",
+          364
+        ],
+        [
+          "picture quality",
+          331
+        ],
+        [
+          "zoom",
+          269
+        ],
+        [
+          "lenses",
+          232
+        ],
+        [
+          "focus",
+          230
+        ],
+        [
+          "video quality",
+          101
+        ],
+        [
+          "image quality",
+          94
+        ],
+        [
+          "camera quality",
+          11
+        ]
+      ]
+    },
+    "screen": {
+      "resenas_unicas": 3617,
+      "porcentaje_corpus": 7.23,
+      "terminos": [
+        [
+          "screen",
+          2232
+        ],
+        [
+          "monitor",
+          844
+        ],
+        [
+          "display",
+          609
+        ],
+        [
+          "screen protector",
+          265
+        ],
+        [
+          "resolution",
+          261
+        ],
+        [
+          "touch screen",
+          168
+        ],
+        [
+          "brightness",
+          158
+        ],
+        [
+          "screens",
+          148
+        ],
+        [
+          "glare",
+          90
+        ],
+        [
+          "touchscreen",
+          67
+        ],
+        [
+          "pixels",
+          46
+        ],
+        [
+          "screen size",
+          36
+        ],
+        [
+          "screen quality",
+          23
+        ],
+        [
+          "display quality",
+          4
+        ]
+      ]
+    },
+    "connectivity": {
+      "resenas_unicas": 10434,
+      "porcentaje_corpus": 20.87,
+      "terminos": [
+        [
+          "cable",
+          2465
+        ],
+        [
+          "usb",
+          2060
+        ],
+        [
+          "cord",
+          1381
+        ],
+        [
+          "connect",
+          1098
+        ],
+        [
+          "bluetooth",
+          1040
+        ],
+        [
+          "cables",
+          1024
+        ],
+        [
+          "connection",
+          957
+        ],
+        [
+          "port",
+          845
+        ],
+        [
+          "pair",
+          832
+        ],
+        [
+          "wireless",
+          819
+        ],
+        [
+          "connected",
+          816
+        ],
+        [
+          "adapter",
+          800
+        ],
+        [
+          "wifi",
+          757
+        ],
+        [
+          "signal",
+          680
+        ],
+        [
+          "hdmi",
+          645
+        ],
+        [
+          "router",
+          588
+        ],
+        [
+          "ports",
+          568
+        ],
+        [
+          "usb cable",
+          189
+        ],
+        [
+          "connectivity",
+          180
+        ],
+        [
+          "wi fi",
+          175
+        ],
+        [
+          "pairing",
+          147
+        ],
+        [
+          "hdmi cable",
+          139
+        ],
+        [
+          "bluetooth connection",
+          58
+        ],
+        [
+          "wifi signal",
+          57
+        ]
+      ]
+    },
+    "quality": {
+      "resenas_unicas": 10341,
+      "porcentaje_corpus": 20.68,
+      "terminos": [
+        [
+          "quality",
+          5462
+        ],
+        [
+          "sturdy",
+          1189
+        ],
+        [
+          "plastic",
+          923
+        ],
+        [
+          "solid",
+          809
+        ],
+        [
+          "heavy",
+          800
+        ],
+        [
+          "durable",
+          711
+        ],
+        [
+          "good quality",
+          691
+        ],
+        [
+          "well made",
+          688
+        ],
+        [
+          "build",
+          473
+        ],
+        [
+          "material",
+          442
+        ],
+        [
+          "high quality",
+          406
+        ],
+        [
+          "lightweight",
+          384
+        ],
+        [
+          "broken",
+          323
+        ],
+        [
+          "great quality",
+          293
+        ],
+        [
+          "flimsy",
+          287
+        ],
+        [
+          "build quality",
+          223
+        ],
+        [
+          "defective",
+          218
+        ],
+        [
+          "durability",
+          183
+        ],
+        [
+          "materials",
+          130
+        ],
+        [
+          "poor quality",
+          82
+        ]
+      ]
+    },
+    "price": {
+      "resenas_unicas": 10557,
+      "porcentaje_corpus": 21.11,
+      "terminos": [
+        [
+          "price",
+          4966
+        ],
+        [
+          "money",
+          1693
+        ],
+        [
+          "worth",
+          1379
+        ],
+        [
+          "cheap",
+          1275
+        ],
+        [
+          "value",
+          929
+        ],
+        [
+          "deal",
+          897
+        ],
+        [
+          "expensive",
+          895
+        ],
+        [
+          "cost",
+          736
+        ],
+        [
+          "great price",
+          722
+        ],
+        [
+          "good price",
+          464
+        ],
+        [
+          "cheaper",
+          428
+        ],
+        [
+          "priced",
+          317
+        ],
+        [
+          "great value",
+          311
+        ],
+        [
+          "waste money",
+          255
+        ],
+        [
+          "good value",
+          247
+        ],
+        [
+          "price point",
+          235
+        ],
+        [
+          "worth money",
+          220
+        ],
+        [
+          "affordable",
+          207
+        ],
+        [
+          "budget",
+          161
+        ],
+        [
+          "costs",
+          125
+        ],
+        [
+          "prices",
+          93
+        ]
+      ]
+    },
+    "audio_candidato": {
+      "resenas_unicas": 7228,
+      "porcentaje_corpus": 14.46,
+      "terminos": [
+        [
+          "sound",
+          4245
+        ],
+        [
+          "headphones",
+          1296
+        ],
+        [
+          "sound quality",
+          1183
+        ],
+        [
+          "speaker",
+          1001
+        ],
+        [
+          "speakers",
+          994
+        ],
+        [
+          "volume",
+          987
+        ],
+        [
+          "audio",
+          924
+        ],
+        [
+          "noise",
+          780
+        ],
+        [
+          "bass",
+          688
+        ],
+        [
+          "earbuds",
+          511
+        ],
+        [
+          "stereo",
+          327
+        ],
+        [
+          "mic",
+          261
+        ],
+        [
+          "microphone",
+          243
+        ],
+        [
+          "ear buds",
+          219
+        ],
+        [
+          "audio quality",
+          109
+        ],
+        [
+          "noise cancelling",
+          100
+        ],
+        [
+          "treble",
+          98
+        ],
+        [
+          "noise canceling",
+          82
+        ]
+      ]
+    }
+  }
+}
