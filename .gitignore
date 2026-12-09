@@ -1,0 +1,18 @@
+# Entornos virtuales y cache de Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Datos crudos e instancias pesadas (conservar solo I1 de 19.5 MB)
+data/raw/
+data/instances/*.jsonl
+!data/instances/I1_electronics_50k.jsonl
+
+# Pesos/caches temporales de Deep Learning y notas internas
+anexo_ml/modelos/
+hf_cache/
+CONTEXTO_AGENTE.md
+.DS_Store

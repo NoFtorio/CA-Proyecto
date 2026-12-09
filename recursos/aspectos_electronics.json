@@ -1,0 +1,172 @@
+{
+  "price": {
+    "unigramas": [
+      "affordable",
+      "budget",
+      "cheap",
+      "cheaper",
+      "cost",
+      "costs",
+      "expensive",
+      "money",
+      "price",
+      "priced",
+      "prices",
+      "value",
+      "worth"
+    ],
+    "bigramas": [
+      "good deal",
+      "good price",
+      "good value",
+      "great deal",
+      "great price",
+      "great value",
+      "price point",
+      "waste money",
+      "worth money"
+    ]
+  },
+  "connectivity": {
+    "unigramas": [
+      "adapter",
+      "bluetooth",
+      "cable",
+      "cables",
+      "connect",
+      "connected",
+      "connection",
+      "connectivity",
+      "cord",
+      "ethernet",
+      "hdmi",
+      "pair",
+      "pairing",
+      "port",
+      "ports",
+      "router",
+      "signal",
+      "usb",
+      "wifi",
+      "wireless"
+    ],
+    "bigramas": [
+      "bluetooth connection",
+      "hdmi cable",
+      "usb cable",
+      "wi fi",
+      "wifi signal"
+    ]
+  },
+  "quality": {
+    "unigramas": [
+      "build",
+      "craftsmanship",
+      "durability",
+      "durable",
+      "flimsy",
+      "lightweight",
+      "material",
+      "materials",
+      "plastic",
+      "quality",
+      "solid",
+      "sturdy"
+    ],
+    "bigramas": [
+      "build quality",
+      "good quality",
+      "great quality",
+      "high quality",
+      "poor quality",
+      "well made"
+    ]
+  },
+  "audio": {
+    "unigramas": [
+      "audio",
+      "bass",
+      "earbud",
+      "earbuds",
+      "headphone",
+      "headphones",
+      "headset",
+      "mic",
+      "microphone",
+      "noise",
+      "sound",
+      "speaker",
+      "speakers",
+      "stereo",
+      "treble",
+      "volume"
+    ],
+    "bigramas": [
+      "audio quality",
+      "ear buds",
+      "noise canceling",
+      "noise cancelling",
+      "sound quality"
+    ]
+  },
+  "battery": {
+    "unigramas": [
+      "batteries",
+      "battery",
+      "charge",
+      "charger",
+      "charging",
+      "rechargeable"
+    ],
+    "bigramas": [
+      "battery life",
+      "battery power",
+      "fast charging",
+      "power bank",
+      "usb charging"
+    ]
+  },
+  "camera": {
+    "unigramas": [
+      "camera",
+      "cameras",
+      "lens",
+      "lenses",
+      "photo",
+      "photos",
+      "shutter",
+      "tripod",
+      "webcam",
+      "zoom"
+    ],
+    "bigramas": [
+      "camera quality",
+      "image quality",
+      "photo quality"
+    ]
+  },
+  "screen": {
+    "unigramas": [
+      "brightness",
+      "display",
+      "glare",
+      "lcd",
+      "monitor",
+      "monitors",
+      "oled",
+      "pixels",
+      "resolution",
+      "screen",
+      "screens",
+      "touchscreen"
+    ],
+    "bigramas": [
+      "display quality",
+      "picture quality",
+      "screen protector",
+      "screen quality",
+      "screen size",
+      "touch screen"
+    ]
+  }
+}

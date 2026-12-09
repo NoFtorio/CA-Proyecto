@@ -1,0 +1,71 @@
+{
+  "creado_utc": "2026-12-01T04:00:31.875808+00:00",
+  "politica_tokenizacion": {
+    "html_unescape": true,
+    "eliminacion_etiquetas_html": "<[^>]+> -> espacio",
+    "normalizacion_apostrofos_unicode": true,
+    "regex_token": "[a-z]+(?:'[a-z]+)?",
+    "contracciones_negativas_a_not": true,
+    "longitud_minima_token": 2
+  },
+  "stopwords": {
+    "archivo": "stopwords_en.txt",
+    "fuente_oficial": "https://raw.githubusercontent.com/nltk/nltk_data/gh-pages/packages/corpora/stopwords.zip",
+    "total_nltk_original": 198,
+    "negaciones_protegidas_configuradas": [
+      "never",
+      "no",
+      "nor",
+      "not"
+    ],
+    "negaciones_removidas_de_nltk": [
+      "no",
+      "nor",
+      "not"
+    ],
+    "negaciones_ya_ausentes_en_nltk": [
+      "never"
+    ],
+    "total_congeladas": 195
+  },
+  "lexicon": {
+    "archivo": "lexicon_sentimiento.json",
+    "fuente_oficial": "https://raw.githubusercontent.com/cjhutto/vaderSentiment/master/vaderSentiment/vader_lexicon.txt",
+    "total_entradas_vader_original": 7520,
+    "escala": "enteros_x10 (equivalente exacto a VADER original [-4.0, +4.0])",
+    "rango_min": -39,
+    "rango_max": 34,
+    "total_congeladas": 7206,
+    "total_positivas": 3181,
+    "total_negativas": 4025,
+    "descartadas": {
+      "no_alfabetico_o_simbolo": 304,
+      "negacion_protegida": [
+        {
+          "token": "no",
+          "peso_vader_original": -1.2,
+          "peso_x10": -12
+        }
+      ],
+      "peso_cero": 0,
+      "duplicadas_minusculas": 8
+    },
+    "solapadas_con_stopwords_eliminadas": [
+      "won"
+    ],
+    "ejemplos_verificacion": {
+      "excellent": 27,
+      "great": 31,
+      "good": 19,
+      "bad": -25,
+      "poor": -21,
+      "broken": -21,
+      "terrible": -21,
+      "defective": -19
+    }
+  },
+  "sha256": {
+    "stopwords_en.txt": "441a620d5d53598bf2142ff5b5ef4fe7cc9ef0c3db87ad5c820ab0e53f75eb16",
+    "lexicon_sentimiento.json": "2c5ae9e38aa424a6c052f88f2cdbf23dcd706c88956450c528d974cd807401e7"
+  }
+}

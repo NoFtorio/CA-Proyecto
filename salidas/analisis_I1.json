@@ -1,0 +1,3802 @@
+{
+  "instancia": "I1",
+  "total_resenas": 50000,
+  "sentimientos": {
+    "negativa": 4920,
+    "neutral": 4277,
+    "positiva": 40803
+  },
+  "matriz_confusion": {
+    "negativa": {
+      "negativa": 2531,
+      "neutral": 986,
+      "positiva": 3484
+    },
+    "neutral": {
+      "negativa": 615,
+      "neutral": 373,
+      "positiva": 2615
+    },
+    "positiva": {
+      "negativa": 1774,
+      "neutral": 2918,
+      "positiva": 34704
+    }
+  },
+  "metricas_clasificador": {
+    "total": 50000,
+    "accuracy": 0.75216,
+    "f1_macro": 0.46158201905313123,
+    "por_clase": {
+      "negativa": {
+        "soporte": 7001,
+        "precision": 0.5144308943089431,
+        "recall": 0.36151978288815884,
+        "f1": 0.4246288063081956
+      },
+      "neutral": {
+        "soporte": 3603,
+        "precision": 0.08721066167874679,
+        "recall": 0.1035248404107688,
+        "f1": 0.09467005076142132
+      },
+      "positiva": {
+        "soporte": 39396,
+        "precision": 0.8505256966399529,
+        "recall": 0.8809016143770941,
+        "f1": 0.8654472000897767
+      }
+    }
+  },
+  "aspectos": {
+    "price": {
+      "negativa": 980,
+      "neutral": 218,
+      "positiva": 9029
+    },
+    "connectivity": {
+      "negativa": 1161,
+      "neutral": 423,
+      "positiva": 8862
+    },
+    "quality": {
+      "negativa": 697,
+      "neutral": 251,
+      "positiva": 8560
+    },
+    "audio": {
+      "negativa": 684,
+      "neutral": 157,
+      "positiva": 6561
+    },
+    "battery": {
+      "negativa": 636,
+      "neutral": 233,
+      "positiva": 4117
+    },
+    "camera": {
+      "negativa": 334,
+      "neutral": 101,
+      "positiva": 3401
+    },
+    "screen": {
+      "negativa": 395,
+      "neutral": 95,
+      "positiva": 3527
+    }
+  },
+  "tendencias": {
+    "2013-10": {
+      "negativa": 21,
+      "neutral": 5,
+      "positiva": 136,
+      "aspectos": {
+        "price": 47,
+        "connectivity": 47,
+        "quality": 39,
+        "audio": 32,
+        "battery": 22,
+        "camera": 22,
+        "screen": 12
+      }
+    },
+    "2015-05": {
+      "negativa": 33,
+      "neutral": 34,
+      "positiva": 260,
+      "aspectos": {
+        "price": 65,
+        "connectivity": 72,
+        "quality": 59,
+        "audio": 49,
+        "battery": 24,
+        "camera": 16,
+        "screen": 26
+      }
+    },
+    "2019-02": {
+      "negativa": 49,
+      "neutral": 43,
+      "positiva": 311,
+      "aspectos": {
+        "price": 72,
+        "connectivity": 70,
+        "quality": 83,
+        "audio": 67,
+        "battery": 40,
+        "camera": 25,
+        "screen": 18
+      }
+    },
+    "2021-05": {
+      "negativa": 46,
+      "neutral": 42,
+      "positiva": 384,
+      "aspectos": {
+        "price": 84,
+        "connectivity": 104,
+        "quality": 103,
+        "audio": 92,
+        "battery": 66,
+        "camera": 35,
+        "screen": 46
+      }
+    },
+    "2017-03": {
+      "negativa": 45,
+      "neutral": 51,
+      "positiva": 341,
+      "aspectos": {
+        "price": 79,
+        "connectivity": 81,
+        "quality": 75,
+        "audio": 45,
+        "battery": 32,
+        "camera": 34,
+        "screen": 25
+      }
+    },
+    "2022-04": {
+      "negativa": 36,
+      "neutral": 29,
+      "positiva": 275,
+      "aspectos": {
+        "price": 67,
+        "connectivity": 95,
+        "quality": 66,
+        "audio": 59,
+        "battery": 40,
+        "camera": 26,
+        "screen": 22
+      }
+    },
+    "2021-02": {
+      "negativa": 37,
+      "neutral": 35,
+      "positiva": 379,
+      "aspectos": {
+        "price": 80,
+        "connectivity": 106,
+        "quality": 89,
+        "audio": 63,
+        "battery": 48,
+        "camera": 39,
+        "screen": 38
+      }
+    },
+    "2020-07": {
+      "negativa": 44,
+      "neutral": 34,
+      "positiva": 408,
+      "aspectos": {
+        "price": 90,
+        "connectivity": 112,
+        "quality": 77,
+        "audio": 80,
+        "battery": 67,
+        "camera": 29,
+        "screen": 47
+      }
+    },
+    "2020-08": {
+      "negativa": 63,
+      "neutral": 44,
+      "positiva": 353,
+      "aspectos": {
+        "price": 87,
+        "connectivity": 107,
+        "quality": 89,
+        "audio": 72,
+        "battery": 44,
+        "camera": 34,
+        "screen": 46
+      }
+    },
+    "2018-06": {
+      "negativa": 36,
+      "neutral": 32,
+      "positiva": 314,
+      "aspectos": {
+        "price": 64,
+        "connectivity": 69,
+        "quality": 74,
+        "audio": 57,
+        "battery": 33,
+        "camera": 26,
+        "screen": 28
+      }
+    },
+    "2015-12": {
+      "negativa": 35,
+      "neutral": 45,
+      "positiva": 390,
+      "aspectos": {
+        "price": 104,
+        "connectivity": 81,
+        "quality": 85,
+        "audio": 54,
+        "battery": 29,
+        "camera": 36,
+        "screen": 35
+      }
+    },
+    "2013-02": {
+      "negativa": 15,
+      "neutral": 4,
+      "positiva": 134,
+      "aspectos": {
+        "price": 41,
+        "connectivity": 42,
+        "quality": 37,
+        "audio": 29,
+        "battery": 19,
+        "camera": 15,
+        "screen": 20
+      }
+    },
+    "2015-03": {
+      "negativa": 41,
+      "neutral": 44,
+      "positiva": 315,
+      "aspectos": {
+        "price": 81,
+        "connectivity": 78,
+        "quality": 54,
+        "audio": 48,
+        "battery": 35,
+        "camera": 25,
+        "screen": 30
+      }
+    },
+    "2013-03": {
+      "negativa": 20,
+      "neutral": 5,
+      "positiva": 147,
+      "aspectos": {
+        "price": 53,
+        "connectivity": 51,
+        "quality": 40,
+        "audio": 31,
+        "battery": 15,
+        "camera": 18,
+        "screen": 20
+      }
+    },
+    "2016-11": {
+      "negativa": 29,
+      "neutral": 37,
+      "positiva": 317,
+      "aspectos": {
+        "price": 66,
+        "connectivity": 83,
+        "quality": 71,
+        "audio": 48,
+        "battery": 34,
+        "camera": 28,
+        "screen": 24
+      }
+    },
+    "2017-12": {
+      "negativa": 46,
+      "neutral": 44,
+      "positiva": 316,
+      "aspectos": {
+        "price": 74,
+        "connectivity": 67,
+        "quality": 63,
+        "audio": 44,
+        "battery": 30,
+        "camera": 20,
+        "screen": 26
+      }
+    },
+    "2017-01": {
+      "negativa": 36,
+      "neutral": 35,
+      "positiva": 469,
+      "aspectos": {
+        "price": 92,
+        "connectivity": 92,
+        "quality": 94,
+        "audio": 65,
+        "battery": 38,
+        "camera": 37,
+        "screen": 32
+      }
+    },
+    "2019-06": {
+      "negativa": 40,
+      "neutral": 53,
+      "positiva": 383,
+      "aspectos": {
+        "price": 91,
+        "connectivity": 87,
+        "quality": 86,
+        "audio": 65,
+        "battery": 51,
+        "camera": 18,
+        "screen": 30
+      }
+    },
+    "2014-07": {
+      "negativa": 27,
+      "neutral": 22,
+      "positiva": 244,
+      "aspectos": {
+        "price": 66,
+        "connectivity": 52,
+        "quality": 53,
+        "audio": 48,
+        "battery": 16,
+        "camera": 18,
+        "screen": 21
+      }
+    },
+    "2022-06": {
+      "negativa": 48,
+      "neutral": 32,
+      "positiva": 234,
+      "aspectos": {
+        "price": 66,
+        "connectivity": 66,
+        "quality": 62,
+        "audio": 57,
+        "battery": 39,
+        "camera": 23,
+        "screen": 30
+      }
+    },
+    "2022-02": {
+      "negativa": 40,
+      "neutral": 31,
+      "positiva": 271,
+      "aspectos": {
+        "price": 59,
+        "connectivity": 77,
+        "quality": 62,
+        "audio": 51,
+        "battery": 34,
+        "camera": 23,
+        "screen": 24
+      }
+    },
+    "2022-01": {
+      "negativa": 55,
+      "neutral": 38,
+      "positiva": 371,
+      "aspectos": {
+        "price": 85,
+        "connectivity": 100,
+        "quality": 87,
+        "audio": 65,
+        "battery": 58,
+        "camera": 43,
+        "screen": 42
+      }
+    },
+    "2020-12": {
+      "negativa": 49,
+      "neutral": 35,
+      "positiva": 446,
+      "aspectos": {
+        "price": 86,
+        "connectivity": 101,
+        "quality": 104,
+        "audio": 63,
+        "battery": 44,
+        "camera": 53,
+        "screen": 42
+      }
+    },
+    "2020-04": {
+      "negativa": 28,
+      "neutral": 35,
+      "positiva": 280,
+      "aspectos": {
+        "price": 69,
+        "connectivity": 81,
+        "quality": 74,
+        "audio": 47,
+        "battery": 43,
+        "camera": 26,
+        "screen": 33
+      }
+    },
+    "2019-03": {
+      "negativa": 46,
+      "neutral": 53,
+      "positiva": 387,
+      "aspectos": {
+        "price": 95,
+        "connectivity": 107,
+        "quality": 97,
+        "audio": 69,
+        "battery": 61,
+        "camera": 38,
+        "screen": 37
+      }
+    },
+    "2018-03": {
+      "negativa": 51,
+      "neutral": 37,
+      "positiva": 391,
+      "aspectos": {
+        "price": 79,
+        "connectivity": 67,
+        "quality": 89,
+        "audio": 68,
+        "battery": 39,
+        "camera": 30,
+        "screen": 30
+      }
+    },
+    "2017-08": {
+      "negativa": 30,
+      "neutral": 42,
+      "positiva": 350,
+      "aspectos": {
+        "price": 74,
+        "connectivity": 65,
+        "quality": 61,
+        "audio": 50,
+        "battery": 30,
+        "camera": 30,
+        "screen": 20
+      }
+    },
+    "2021-04": {
+      "negativa": 46,
+      "neutral": 52,
+      "positiva": 391,
+      "aspectos": {
+        "price": 88,
+        "connectivity": 103,
+        "quality": 87,
+        "audio": 83,
+        "battery": 54,
+        "camera": 35,
+        "screen": 31
+      }
+    },
+    "2020-01": {
+      "negativa": 65,
+      "neutral": 79,
+      "positiva": 598,
+      "aspectos": {
+        "price": 110,
+        "connectivity": 125,
+        "quality": 114,
+        "audio": 106,
+        "battery": 82,
+        "camera": 46,
+        "screen": 49
+      }
+    },
+    "2017-07": {
+      "negativa": 34,
+      "neutral": 31,
+      "positiva": 337,
+      "aspectos": {
+        "price": 83,
+        "connectivity": 76,
+        "quality": 68,
+        "audio": 60,
+        "battery": 37,
+        "camera": 27,
+        "screen": 31
+      }
+    },
+    "2020-10": {
+      "negativa": 54,
+      "neutral": 39,
+      "positiva": 411,
+      "aspectos": {
+        "price": 93,
+        "connectivity": 119,
+        "quality": 104,
+        "audio": 81,
+        "battery": 76,
+        "camera": 36,
+        "screen": 34
+      }
+    },
+    "2018-12": {
+      "negativa": 41,
+      "neutral": 36,
+      "positiva": 359,
+      "aspectos": {
+        "price": 78,
+        "connectivity": 95,
+        "quality": 86,
+        "audio": 77,
+        "battery": 44,
+        "camera": 35,
+        "screen": 33
+      }
+    },
+    "2021-06": {
+      "negativa": 55,
+      "neutral": 49,
+      "positiva": 363,
+      "aspectos": {
+        "price": 80,
+        "connectivity": 91,
+        "quality": 81,
+        "audio": 64,
+        "battery": 51,
+        "camera": 37,
+        "screen": 31
+      }
+    },
+    "2014-12": {
+      "negativa": 34,
+      "neutral": 53,
+      "positiva": 349,
+      "aspectos": {
+        "price": 85,
+        "connectivity": 74,
+        "quality": 54,
+        "audio": 64,
+        "battery": 36,
+        "camera": 43,
+        "screen": 40
+      }
+    },
+    "2013-05": {
+      "negativa": 17,
+      "neutral": 6,
+      "positiva": 135,
+      "aspectos": {
+        "price": 50,
+        "connectivity": 39,
+        "quality": 33,
+        "audio": 28,
+        "battery": 11,
+        "camera": 18,
+        "screen": 10
+      }
+    },
+    "2009-11": {
+      "negativa": 1,
+      "neutral": 0,
+      "positiva": 11,
+      "aspectos": {
+        "price": 6,
+        "connectivity": 2,
+        "quality": 2,
+        "audio": 2,
+        "battery": 2,
+        "camera": 1,
+        "screen": 1
+      }
+    },
+    "2019-05": {
+      "negativa": 33,
+      "neutral": 63,
+      "positiva": 328,
+      "aspectos": {
+        "price": 78,
+        "connectivity": 87,
+        "quality": 77,
+        "audio": 64,
+        "battery": 36,
+        "camera": 17,
+        "screen": 30
+      }
+    },
+    "2018-10": {
+      "negativa": 44,
+      "neutral": 35,
+      "positiva": 265,
+      "aspectos": {
+        "price": 61,
+        "connectivity": 68,
+        "quality": 60,
+        "audio": 44,
+        "battery": 38,
+        "camera": 23,
+        "screen": 19
+      }
+    },
+    "2017-11": {
+      "negativa": 29,
+      "neutral": 39,
+      "positiva": 295,
+      "aspectos": {
+        "price": 65,
+        "connectivity": 62,
+        "quality": 56,
+        "audio": 29,
+        "battery": 22,
+        "camera": 32,
+        "screen": 25
+      }
+    },
+    "2017-09": {
+      "negativa": 29,
+      "neutral": 35,
+      "positiva": 311,
+      "aspectos": {
+        "price": 59,
+        "connectivity": 78,
+        "quality": 81,
+        "audio": 50,
+        "battery": 33,
+        "camera": 28,
+        "screen": 18
+      }
+    },
+    "2021-07": {
+      "negativa": 54,
+      "neutral": 51,
+      "positiva": 366,
+      "aspectos": {
+        "price": 85,
+        "connectivity": 100,
+        "quality": 80,
+        "audio": 67,
+        "battery": 50,
+        "camera": 32,
+        "screen": 33
+      }
+    },
+    "2018-07": {
+      "negativa": 43,
+      "neutral": 32,
+      "positiva": 372,
+      "aspectos": {
+        "price": 83,
+        "connectivity": 73,
+        "quality": 66,
+        "audio": 57,
+        "battery": 41,
+        "camera": 32,
+        "screen": 29
+      }
+    },
+    "2021-12": {
+      "negativa": 47,
+      "neutral": 41,
+      "positiva": 334,
+      "aspectos": {
+        "price": 88,
+        "connectivity": 95,
+        "quality": 68,
+        "audio": 60,
+        "battery": 63,
+        "camera": 32,
+        "screen": 38
+      }
+    },
+    "2022-11": {
+      "negativa": 52,
+      "neutral": 35,
+      "positiva": 309,
+      "aspectos": {
+        "price": 79,
+        "connectivity": 106,
+        "quality": 89,
+        "audio": 62,
+        "battery": 50,
+        "camera": 33,
+        "screen": 36
+      }
+    },
+    "2019-10": {
+      "negativa": 46,
+      "neutral": 54,
+      "positiva": 339,
+      "aspectos": {
+        "price": 77,
+        "connectivity": 88,
+        "quality": 69,
+        "audio": 57,
+        "battery": 43,
+        "camera": 29,
+        "screen": 30
+      }
+    },
+    "2013-12": {
+      "negativa": 24,
+      "neutral": 5,
+      "positiva": 222,
+      "aspectos": {
+        "price": 72,
+        "connectivity": 73,
+        "quality": 57,
+        "audio": 50,
+        "battery": 26,
+        "camera": 26,
+        "screen": 32
+      }
+    },
+    "2018-11": {
+      "negativa": 37,
+      "neutral": 22,
+      "positiva": 254,
+      "aspectos": {
+        "price": 60,
+        "connectivity": 63,
+        "quality": 63,
+        "audio": 44,
+        "battery": 32,
+        "camera": 26,
+        "screen": 22
+      }
+    },
+    "2010-03": {
+      "negativa": 3,
+      "neutral": 0,
+      "positiva": 20,
+      "aspectos": {
+        "price": 8,
+        "connectivity": 2,
+        "quality": 7,
+        "audio": 5,
+        "battery": 4,
+        "camera": 9,
+        "screen": 7
+      }
+    },
+    "2023-03": {
+      "negativa": 31,
+      "neutral": 15,
+      "positiva": 193,
+      "aspectos": {
+        "price": 48,
+        "connectivity": 56,
+        "quality": 43,
+        "audio": 43,
+        "battery": 32,
+        "camera": 20,
+        "screen": 22
+      }
+    },
+    "2014-03": {
+      "negativa": 31,
+      "neutral": 8,
+      "positiva": 173,
+      "aspectos": {
+        "price": 59,
+        "connectivity": 56,
+        "quality": 46,
+        "audio": 33,
+        "battery": 24,
+        "camera": 19,
+        "screen": 21
+      }
+    },
+    "2003-03": {
+      "negativa": 0,
+      "neutral": 0,
+      "positiva": 1,
+      "aspectos": {
+        "price": 0,
+        "connectivity": 0,
+        "quality": 0,
+        "audio": 0,
+        "battery": 0,
+        "camera": 0,
+        "screen": 1
+      }
+    },
+    "2018-01": {
+      "negativa": 45,
+      "neutral": 46,
+      "positiva": 404,
+      "aspectos": {
+        "price": 71,
+        "connectivity": 71,
+        "quality": 82,
+        "audio": 61,
+        "battery": 46,
+        "camera": 28,
+        "screen": 31
+      }
+    },
+    "2016-09": {
+      "negativa": 49,
+      "neutral": 39,
+      "positiva": 294,
+      "aspectos": {
+        "price": 76,
+        "connectivity": 71,
+        "quality": 57,
+        "audio": 37,
+        "battery": 29,
+        "camera": 20,
+        "screen": 17
+      }
+    },
+    "2019-08": {
+      "negativa": 56,
+      "neutral": 53,
+      "positiva": 413,
+      "aspectos": {
+        "price": 98,
+        "connectivity": 109,
+        "quality": 84,
+        "audio": 86,
+        "battery": 41,
+        "camera": 22,
+        "screen": 42
+      }
+    },
+    "2019-07": {
+      "negativa": 46,
+      "neutral": 65,
+      "positiva": 469,
+      "aspectos": {
+        "price": 117,
+        "connectivity": 113,
+        "quality": 95,
+        "audio": 82,
+        "battery": 64,
+        "camera": 28,
+        "screen": 38
+      }
+    },
+    "2022-03": {
+      "negativa": 34,
+      "neutral": 32,
+      "positiva": 309,
+      "aspectos": {
+        "price": 60,
+        "connectivity": 85,
+        "quality": 73,
+        "audio": 49,
+        "battery": 39,
+        "camera": 27,
+        "screen": 26
+      }
+    },
+    "2021-10": {
+      "negativa": 43,
+      "neutral": 32,
+      "positiva": 282,
+      "aspectos": {
+        "price": 65,
+        "connectivity": 91,
+        "quality": 59,
+        "audio": 67,
+        "battery": 32,
+        "camera": 30,
+        "screen": 37
+      }
+    },
+    "2021-03": {
+      "negativa": 50,
+      "neutral": 56,
+      "positiva": 431,
+      "aspectos": {
+        "price": 86,
+        "connectivity": 96,
+        "quality": 101,
+        "audio": 75,
+        "battery": 58,
+        "camera": 39,
+        "screen": 40
+      }
+    },
+    "2019-12": {
+      "negativa": 52,
+      "neutral": 73,
+      "positiva": 546,
+      "aspectos": {
+        "price": 121,
+        "connectivity": 111,
+        "quality": 114,
+        "audio": 90,
+        "battery": 53,
+        "camera": 41,
+        "screen": 38
+      }
+    },
+    "2019-01": {
+      "negativa": 69,
+      "neutral": 64,
+      "positiva": 446,
+      "aspectos": {
+        "price": 104,
+        "connectivity": 100,
+        "quality": 129,
+        "audio": 94,
+        "battery": 48,
+        "camera": 30,
+        "screen": 25
+      }
+    },
+    "2022-12": {
+      "negativa": 54,
+      "neutral": 43,
+      "positiva": 367,
+      "aspectos": {
+        "price": 91,
+        "connectivity": 132,
+        "quality": 110,
+        "audio": 77,
+        "battery": 73,
+        "camera": 42,
+        "screen": 46
+      }
+    },
+    "2018-02": {
+      "negativa": 44,
+      "neutral": 36,
+      "positiva": 325,
+      "aspectos": {
+        "price": 61,
+        "connectivity": 76,
+        "quality": 65,
+        "audio": 59,
+        "battery": 26,
+        "camera": 19,
+        "screen": 18
+      }
+    },
+    "2017-06": {
+      "negativa": 38,
+      "neutral": 30,
+      "positiva": 302,
+      "aspectos": {
+        "price": 64,
+        "connectivity": 65,
+        "quality": 57,
+        "audio": 43,
+        "battery": 28,
+        "camera": 18,
+        "screen": 21
+      }
+    },
+    "2015-04": {
+      "negativa": 24,
+      "neutral": 29,
+      "positiva": 268,
+      "aspectos": {
+        "price": 58,
+        "connectivity": 63,
+        "quality": 48,
+        "audio": 44,
+        "battery": 21,
+        "camera": 17,
+        "screen": 18
+      }
+    },
+    "2016-04": {
+      "negativa": 25,
+      "neutral": 35,
+      "positiva": 352,
+      "aspectos": {
+        "price": 86,
+        "connectivity": 80,
+        "quality": 86,
+        "audio": 54,
+        "battery": 27,
+        "camera": 33,
+        "screen": 31
+      }
+    },
+    "2020-11": {
+      "negativa": 35,
+      "neutral": 33,
+      "positiva": 344,
+      "aspectos": {
+        "price": 86,
+        "connectivity": 105,
+        "quality": 88,
+        "audio": 76,
+        "battery": 39,
+        "camera": 37,
+        "screen": 43
+      }
+    },
+    "2020-03": {
+      "negativa": 41,
+      "neutral": 40,
+      "positiva": 322,
+      "aspectos": {
+        "price": 74,
+        "connectivity": 79,
+        "quality": 85,
+        "audio": 53,
+        "battery": 47,
+        "camera": 30,
+        "screen": 30
+      }
+    },
+    "2023-01": {
+      "negativa": 50,
+      "neutral": 46,
+      "positiva": 376,
+      "aspectos": {
+        "price": 97,
+        "connectivity": 100,
+        "quality": 112,
+        "audio": 71,
+        "battery": 62,
+        "camera": 45,
+        "screen": 45
+      }
+    },
+    "2022-10": {
+      "negativa": 50,
+      "neutral": 37,
+      "positiva": 354,
+      "aspectos": {
+        "price": 75,
+        "connectivity": 103,
+        "quality": 94,
+        "audio": 73,
+        "battery": 58,
+        "camera": 45,
+        "screen": 42
+      }
+    },
+    "2020-05": {
+      "negativa": 41,
+      "neutral": 35,
+      "positiva": 318,
+      "aspectos": {
+        "price": 77,
+        "connectivity": 68,
+        "quality": 67,
+        "audio": 53,
+        "battery": 53,
+        "camera": 30,
+        "screen": 32
+      }
+    },
+    "2015-08": {
+      "negativa": 31,
+      "neutral": 35,
+      "positiva": 298,
+      "aspectos": {
+        "price": 74,
+        "connectivity": 69,
+        "quality": 45,
+        "audio": 38,
+        "battery": 27,
+        "camera": 33,
+        "screen": 28
+      }
+    },
+    "2010-11": {
+      "negativa": 5,
+      "neutral": 0,
+      "positiva": 37,
+      "aspectos": {
+        "price": 17,
+        "connectivity": 20,
+        "quality": 12,
+        "audio": 14,
+        "battery": 5,
+        "camera": 6,
+        "screen": 6
+      }
+    },
+    "2014-02": {
+      "negativa": 21,
+      "neutral": 7,
+      "positiva": 176,
+      "aspectos": {
+        "price": 60,
+        "connectivity": 56,
+        "quality": 46,
+        "audio": 39,
+        "battery": 23,
+        "camera": 20,
+        "screen": 24
+      }
+    },
+    "2021-01": {
+      "negativa": 44,
+      "neutral": 52,
+      "positiva": 471,
+      "aspectos": {
+        "price": 84,
+        "connectivity": 106,
+        "quality": 114,
+        "audio": 79,
+        "battery": 66,
+        "camera": 47,
+        "screen": 58
+      }
+    },
+    "2014-11": {
+      "negativa": 34,
+      "neutral": 31,
+      "positiva": 247,
+      "aspectos": {
+        "price": 57,
+        "connectivity": 45,
+        "quality": 48,
+        "audio": 36,
+        "battery": 23,
+        "camera": 24,
+        "screen": 21
+      }
+    },
+    "2013-04": {
+      "negativa": 13,
+      "neutral": 6,
+      "positiva": 125,
+      "aspectos": {
+        "price": 46,
+        "connectivity": 40,
+        "quality": 28,
+        "audio": 27,
+        "battery": 16,
+        "camera": 17,
+        "screen": 21
+      }
+    },
+    "2022-07": {
+      "negativa": 45,
+      "neutral": 39,
+      "positiva": 315,
+      "aspectos": {
+        "price": 72,
+        "connectivity": 101,
+        "quality": 90,
+        "audio": 75,
+        "battery": 60,
+        "camera": 19,
+        "screen": 38
+      }
+    },
+    "2015-02": {
+      "negativa": 40,
+      "neutral": 38,
+      "positiva": 334,
+      "aspectos": {
+        "price": 95,
+        "connectivity": 60,
+        "quality": 54,
+        "audio": 49,
+        "battery": 25,
+        "camera": 22,
+        "screen": 25
+      }
+    },
+    "2012-08": {
+      "negativa": 8,
+      "neutral": 1,
+      "positiva": 58,
+      "aspectos": {
+        "price": 28,
+        "connectivity": 24,
+        "quality": 20,
+        "audio": 12,
+        "battery": 12,
+        "camera": 10,
+        "screen": 14
+      }
+    },
+    "2020-09": {
+      "negativa": 46,
+      "neutral": 37,
+      "positiva": 327,
+      "aspectos": {
+        "price": 73,
+        "connectivity": 80,
+        "quality": 84,
+        "audio": 58,
+        "battery": 58,
+        "camera": 31,
+        "screen": 36
+      }
+    },
+    "2013-01": {
+      "negativa": 20,
+      "neutral": 10,
+      "positiva": 194,
+      "aspectos": {
+        "price": 48,
+        "connectivity": 65,
+        "quality": 46,
+        "audio": 43,
+        "battery": 26,
+        "camera": 23,
+        "screen": 19
+      }
+    },
+    "2019-04": {
+      "negativa": 30,
+      "neutral": 29,
+      "positiva": 290,
+      "aspectos": {
+        "price": 74,
+        "connectivity": 83,
+        "quality": 57,
+        "audio": 59,
+        "battery": 32,
+        "camera": 33,
+        "screen": 24
+      }
+    },
+    "2014-08": {
+      "negativa": 25,
+      "neutral": 24,
+      "positiva": 272,
+      "aspectos": {
+        "price": 86,
+        "connectivity": 67,
+        "quality": 53,
+        "audio": 48,
+        "battery": 28,
+        "camera": 36,
+        "screen": 29
+      }
+    },
+    "2021-08": {
+      "negativa": 58,
+      "neutral": 65,
+      "positiva": 307,
+      "aspectos": {
+        "price": 78,
+        "connectivity": 90,
+        "quality": 82,
+        "audio": 69,
+        "battery": 46,
+        "camera": 27,
+        "screen": 38
+      }
+    },
+    "2021-11": {
+      "negativa": 41,
+      "neutral": 35,
+      "positiva": 276,
+      "aspectos": {
+        "price": 54,
+        "connectivity": 71,
+        "quality": 67,
+        "audio": 59,
+        "battery": 40,
+        "camera": 22,
+        "screen": 17
+      }
+    },
+    "2015-06": {
+      "negativa": 42,
+      "neutral": 25,
+      "positiva": 283,
+      "aspectos": {
+        "price": 74,
+        "connectivity": 61,
+        "quality": 68,
+        "audio": 48,
+        "battery": 35,
+        "camera": 24,
+        "screen": 22
+      }
+    },
+    "2018-04": {
+      "negativa": 43,
+      "neutral": 32,
+      "positiva": 347,
+      "aspectos": {
+        "price": 68,
+        "connectivity": 73,
+        "quality": 61,
+        "audio": 52,
+        "battery": 32,
+        "camera": 24,
+        "screen": 27
+      }
+    },
+    "2018-08": {
+      "negativa": 31,
+      "neutral": 31,
+      "positiva": 298,
+      "aspectos": {
+        "price": 68,
+        "connectivity": 67,
+        "quality": 69,
+        "audio": 55,
+        "battery": 36,
+        "camera": 25,
+        "screen": 29
+      }
+    },
+    "2018-09": {
+      "negativa": 29,
+      "neutral": 20,
+      "positiva": 253,
+      "aspectos": {
+        "price": 42,
+        "connectivity": 62,
+        "quality": 51,
+        "audio": 42,
+        "battery": 30,
+        "camera": 21,
+        "screen": 15
+      }
+    },
+    "2014-01": {
+      "negativa": 21,
+      "neutral": 3,
+      "positiva": 274,
+      "aspectos": {
+        "price": 87,
+        "connectivity": 75,
+        "quality": 74,
+        "audio": 63,
+        "battery": 22,
+        "camera": 42,
+        "screen": 30
+      }
+    },
+    "2012-12": {
+      "negativa": 29,
+      "neutral": 7,
+      "positiva": 158,
+      "aspectos": {
+        "price": 68,
+        "connectivity": 59,
+        "quality": 49,
+        "audio": 32,
+        "battery": 29,
+        "camera": 16,
+        "screen": 22
+      }
+    },
+    "2016-05": {
+      "negativa": 37,
+      "neutral": 42,
+      "positiva": 343,
+      "aspectos": {
+        "price": 81,
+        "connectivity": 64,
+        "quality": 69,
+        "audio": 48,
+        "battery": 21,
+        "camera": 24,
+        "screen": 31
+      }
+    },
+    "2016-01": {
+      "negativa": 49,
+      "neutral": 51,
+      "positiva": 413,
+      "aspectos": {
+        "price": 98,
+        "connectivity": 84,
+        "quality": 86,
+        "audio": 61,
+        "battery": 30,
+        "camera": 24,
+        "screen": 36
+      }
+    },
+    "2022-08": {
+      "negativa": 61,
+      "neutral": 52,
+      "positiva": 327,
+      "aspectos": {
+        "price": 77,
+        "connectivity": 89,
+        "quality": 89,
+        "audio": 67,
+        "battery": 44,
+        "camera": 37,
+        "screen": 33
+      }
+    },
+    "2019-11": {
+      "negativa": 46,
+      "neutral": 48,
+      "positiva": 374,
+      "aspectos": {
+        "price": 83,
+        "connectivity": 89,
+        "quality": 104,
+        "audio": 69,
+        "battery": 61,
+        "camera": 31,
+        "screen": 35
+      }
+    },
+    "2023-02": {
+      "negativa": 41,
+      "neutral": 29,
+      "positiva": 310,
+      "aspectos": {
+        "price": 70,
+        "connectivity": 95,
+        "quality": 84,
+        "audio": 59,
+        "battery": 45,
+        "camera": 27,
+        "screen": 37
+      }
+    },
+    "2019-09": {
+      "negativa": 31,
+      "neutral": 35,
+      "positiva": 319,
+      "aspectos": {
+        "price": 73,
+        "connectivity": 67,
+        "quality": 80,
+        "audio": 57,
+        "battery": 30,
+        "camera": 22,
+        "screen": 18
+      }
+    },
+    "2015-09": {
+      "negativa": 34,
+      "neutral": 39,
+      "positiva": 305,
+      "aspectos": {
+        "price": 78,
+        "connectivity": 82,
+        "quality": 65,
+        "audio": 50,
+        "battery": 21,
+        "camera": 26,
+        "screen": 34
+      }
+    },
+    "2022-05": {
+      "negativa": 36,
+      "neutral": 35,
+      "positiva": 252,
+      "aspectos": {
+        "price": 66,
+        "connectivity": 76,
+        "quality": 75,
+        "audio": 55,
+        "battery": 43,
+        "camera": 25,
+        "screen": 18
+      }
+    },
+    "2020-02": {
+      "negativa": 41,
+      "neutral": 47,
+      "positiva": 473,
+      "aspectos": {
+        "price": 93,
+        "connectivity": 122,
+        "quality": 111,
+        "audio": 84,
+        "battery": 62,
+        "camera": 30,
+        "screen": 35
+      }
+    },
+    "2012-05": {
+      "negativa": 7,
+      "neutral": 1,
+      "positiva": 48,
+      "aspectos": {
+        "price": 22,
+        "connectivity": 17,
+        "quality": 14,
+        "audio": 13,
+        "battery": 11,
+        "camera": 3,
+        "screen": 8
+      }
+    },
+    "2011-08": {
+      "negativa": 5,
+      "neutral": 0,
+      "positiva": 41,
+      "aspectos": {
+        "price": 16,
+        "connectivity": 17,
+        "quality": 17,
+        "audio": 13,
+        "battery": 10,
+        "camera": 5,
+        "screen": 12
+      }
+    },
+    "2010-12": {
+      "negativa": 5,
+      "neutral": 2,
+      "positiva": 44,
+      "aspectos": {
+        "price": 28,
+        "connectivity": 13,
+        "quality": 19,
+        "audio": 14,
+        "battery": 11,
+        "camera": 15,
+        "screen": 8
+      }
+    },
+    "2010-09": {
+      "negativa": 3,
+      "neutral": 1,
+      "positiva": 33,
+      "aspectos": {
+        "price": 17,
+        "connectivity": 14,
+        "quality": 9,
+        "audio": 12,
+        "battery": 5,
+        "camera": 11,
+        "screen": 10
+      }
+    },
+    "2010-02": {
+      "negativa": 4,
+      "neutral": 0,
+      "positiva": 23,
+      "aspectos": {
+        "price": 17,
+        "connectivity": 12,
+        "quality": 7,
+        "audio": 8,
+        "battery": 3,
+        "camera": 9,
+        "screen": 2
+      }
+    },
+    "2008-02": {
+      "negativa": 0,
+      "neutral": 0,
+      "positiva": 14,
+      "aspectos": {
+        "price": 3,
+        "connectivity": 7,
+        "quality": 5,
+        "audio": 3,
+        "battery": 3,
+        "camera": 1,
+        "screen": 3
+      }
+    },
+    "2014-05": {
+      "negativa": 25,
+      "neutral": 4,
+      "positiva": 167,
+      "aspectos": {
+        "price": 70,
+        "connectivity": 44,
+        "quality": 34,
+        "audio": 28,
+        "battery": 26,
+        "camera": 19,
+        "screen": 15
+      }
+    },
+    "2016-08": {
+      "negativa": 47,
+      "neutral": 29,
+      "positiva": 378,
+      "aspectos": {
+        "price": 88,
+        "connectivity": 97,
+        "quality": 77,
+        "audio": 50,
+        "battery": 31,
+        "camera": 31,
+        "screen": 31
+      }
+    },
+    "2016-10": {
+      "negativa": 37,
+      "neutral": 39,
+      "positiva": 296,
+      "aspectos": {
+        "price": 70,
+        "connectivity": 71,
+        "quality": 60,
+        "audio": 42,
+        "battery": 19,
+        "camera": 23,
+        "screen": 21
+      }
+    },
+    "2014-06": {
+      "negativa": 15,
+      "neutral": 6,
+      "positiva": 177,
+      "aspectos": {
+        "price": 59,
+        "connectivity": 57,
+        "quality": 49,
+        "audio": 32,
+        "battery": 18,
+        "camera": 23,
+        "screen": 22
+      }
+    },
+    "2011-04": {
+      "negativa": 0,
+      "neutral": 1,
+      "positiva": 38,
+      "aspectos": {
+        "price": 15,
+        "connectivity": 11,
+        "quality": 18,
+        "audio": 9,
+        "battery": 8,
+        "camera": 9,
+        "screen": 4
+      }
+    },
+    "2020-06": {
+      "negativa": 38,
+      "neutral": 38,
+      "positiva": 324,
+      "aspectos": {
+        "price": 79,
+        "connectivity": 84,
+        "quality": 81,
+        "audio": 62,
+        "battery": 45,
+        "camera": 29,
+        "screen": 42
+      }
+    },
+    "2012-09": {
+      "negativa": 11,
+      "neutral": 0,
+      "positiva": 68,
+      "aspectos": {
+        "price": 31,
+        "connectivity": 23,
+        "quality": 30,
+        "audio": 16,
+        "battery": 11,
+        "camera": 10,
+        "screen": 9
+      }
+    },
+    "2016-07": {
+      "negativa": 39,
+      "neutral": 46,
+      "positiva": 332,
+      "aspectos": {
+        "price": 80,
+        "connectivity": 83,
+        "quality": 76,
+        "audio": 51,
+        "battery": 36,
+        "camera": 27,
+        "screen": 26
+      }
+    },
+    "2022-09": {
+      "negativa": 43,
+      "neutral": 30,
+      "positiva": 301,
+      "aspectos": {
+        "price": 78,
+        "connectivity": 92,
+        "quality": 73,
+        "audio": 65,
+        "battery": 60,
+        "camera": 36,
+        "screen": 32
+      }
+    },
+    "2017-10": {
+      "negativa": 41,
+      "neutral": 25,
+      "positiva": 287,
+      "aspectos": {
+        "price": 70,
+        "connectivity": 69,
+        "quality": 72,
+        "audio": 41,
+        "battery": 34,
+        "camera": 18,
+        "screen": 22
+      }
+    },
+    "2016-02": {
+      "negativa": 37,
+      "neutral": 34,
+      "positiva": 373,
+      "aspectos": {
+        "price": 96,
+        "connectivity": 78,
+        "quality": 73,
+        "audio": 48,
+        "battery": 31,
+        "camera": 29,
+        "screen": 26
+      }
+    },
+    "2013-08": {
+      "negativa": 16,
+      "neutral": 9,
+      "positiva": 147,
+      "aspectos": {
+        "price": 57,
+        "connectivity": 54,
+        "quality": 41,
+        "audio": 37,
+        "battery": 22,
+        "camera": 22,
+        "screen": 22
+      }
+    },
+    "2009-07": {
+      "negativa": 0,
+      "neutral": 0,
+      "positiva": 14,
+      "aspectos": {
+        "price": 9,
+        "connectivity": 5,
+        "quality": 4,
+        "audio": 5,
+        "battery": 0,
+        "camera": 1,
+        "screen": 2
+      }
+    },
+    "2021-09": {
+      "negativa": 41,
+      "neutral": 44,
+      "positiva": 340,
+      "aspectos": {
+        "price": 65,
+        "connectivity": 87,
+        "quality": 72,
+        "audio": 53,
+        "battery": 44,
+        "camera": 37,
+        "screen": 30
+      }
+    },
+    "2015-10": {
+      "negativa": 37,
+      "neutral": 31,
+      "positiva": 339,
+      "aspectos": {
+        "price": 82,
+        "connectivity": 82,
+        "quality": 83,
+        "audio": 47,
+        "battery": 31,
+        "camera": 26,
+        "screen": 22
+      }
+    },
+    "2015-01": {
+      "negativa": 36,
+      "neutral": 48,
+      "positiva": 380,
+      "aspectos": {
+        "price": 94,
+        "connectivity": 85,
+        "quality": 85,
+        "audio": 53,
+        "battery": 40,
+        "camera": 31,
+        "screen": 35
+      }
+    },
+    "2014-09": {
+      "negativa": 27,
+      "neutral": 23,
+      "positiva": 264,
+      "aspectos": {
+        "price": 76,
+        "connectivity": 55,
+        "quality": 52,
+        "audio": 38,
+        "battery": 19,
+        "camera": 24,
+        "screen": 17
+      }
+    },
+    "2013-09": {
+      "negativa": 16,
+      "neutral": 0,
+      "positiva": 120,
+      "aspectos": {
+        "price": 47,
+        "connectivity": 31,
+        "quality": 33,
+        "audio": 23,
+        "battery": 18,
+        "camera": 20,
+        "screen": 16
+      }
+    },
+    "2018-05": {
+      "negativa": 30,
+      "neutral": 34,
+      "positiva": 265,
+      "aspectos": {
+        "price": 64,
+        "connectivity": 56,
+        "quality": 51,
+        "audio": 40,
+        "battery": 23,
+        "camera": 28,
+        "screen": 20
+      }
+    },
+    "2012-03": {
+      "negativa": 10,
+      "neutral": 1,
+      "positiva": 66,
+      "aspectos": {
+        "price": 35,
+        "connectivity": 21,
+        "quality": 24,
+        "audio": 17,
+        "battery": 10,
+        "camera": 11,
+        "screen": 12
+      }
+    },
+    "2012-04": {
+      "negativa": 9,
+      "neutral": 0,
+      "positiva": 71,
+      "aspectos": {
+        "price": 27,
+        "connectivity": 20,
+        "quality": 23,
+        "audio": 19,
+        "battery": 9,
+        "camera": 10,
+        "screen": 20
+      }
+    },
+    "2017-04": {
+      "negativa": 22,
+      "neutral": 45,
+      "positiva": 310,
+      "aspectos": {
+        "price": 66,
+        "connectivity": 61,
+        "quality": 61,
+        "audio": 37,
+        "battery": 22,
+        "camera": 22,
+        "screen": 20
+      }
+    },
+    "2015-11": {
+      "negativa": 40,
+      "neutral": 42,
+      "positiva": 334,
+      "aspectos": {
+        "price": 74,
+        "connectivity": 80,
+        "quality": 67,
+        "audio": 57,
+        "battery": 33,
+        "camera": 25,
+        "screen": 28
+      }
+    },
+    "2015-07": {
+      "negativa": 41,
+      "neutral": 34,
+      "positiva": 321,
+      "aspectos": {
+        "price": 81,
+        "connectivity": 71,
+        "quality": 49,
+        "audio": 45,
+        "battery": 34,
+        "camera": 25,
+        "screen": 17
+      }
+    },
+    "2011-09": {
+      "negativa": 9,
+      "neutral": 2,
+      "positiva": 49,
+      "aspectos": {
+        "price": 23,
+        "connectivity": 19,
+        "quality": 19,
+        "audio": 13,
+        "battery": 10,
+        "camera": 12,
+        "screen": 10
+      }
+    },
+    "2017-05": {
+      "negativa": 32,
+      "neutral": 23,
+      "positiva": 285,
+      "aspectos": {
+        "price": 62,
+        "connectivity": 63,
+        "quality": 49,
+        "audio": 45,
+        "battery": 26,
+        "camera": 17,
+        "screen": 27
+      }
+    },
+    "2013-06": {
+      "negativa": 17,
+      "neutral": 1,
+      "positiva": 117,
+      "aspectos": {
+        "price": 46,
+        "connectivity": 32,
+        "quality": 37,
+        "audio": 25,
+        "battery": 12,
+        "camera": 19,
+        "screen": 18
+      }
+    },
+    "2017-02": {
+      "negativa": 44,
+      "neutral": 30,
+      "positiva": 338,
+      "aspectos": {
+        "price": 65,
+        "connectivity": 73,
+        "quality": 71,
+        "audio": 54,
+        "battery": 38,
+        "camera": 27,
+        "screen": 32
+      }
+    },
+    "2012-02": {
+      "negativa": 6,
+      "neutral": 1,
+      "positiva": 64,
+      "aspectos": {
+        "price": 23,
+        "connectivity": 22,
+        "quality": 23,
+        "audio": 23,
+        "battery": 9,
+        "camera": 10,
+        "screen": 15
+      }
+    },
+    "2012-07": {
+      "negativa": 2,
+      "neutral": 1,
+      "positiva": 74,
+      "aspectos": {
+        "price": 34,
+        "connectivity": 21,
+        "quality": 29,
+        "audio": 19,
+        "battery": 10,
+        "camera": 14,
+        "screen": 13
+      }
+    },
+    "2016-12": {
+      "negativa": 53,
+      "neutral": 47,
+      "positiva": 432,
+      "aspectos": {
+        "price": 100,
+        "connectivity": 98,
+        "quality": 87,
+        "audio": 74,
+        "battery": 31,
+        "camera": 20,
+        "screen": 34
+      }
+    },
+    "2014-04": {
+      "negativa": 22,
+      "neutral": 6,
+      "positiva": 182,
+      "aspectos": {
+        "price": 56,
+        "connectivity": 39,
+        "quality": 48,
+        "audio": 36,
+        "battery": 21,
+        "camera": 18,
+        "screen": 25
+      }
+    },
+    "2012-11": {
+      "negativa": 10,
+      "neutral": 0,
+      "positiva": 88,
+      "aspectos": {
+        "price": 31,
+        "connectivity": 28,
+        "quality": 28,
+        "audio": 23,
+        "battery": 10,
+        "camera": 16,
+        "screen": 13
+      }
+    },
+    "2016-06": {
+      "negativa": 33,
+      "neutral": 44,
+      "positiva": 362,
+      "aspectos": {
+        "price": 87,
+        "connectivity": 90,
+        "quality": 77,
+        "audio": 49,
+        "battery": 47,
+        "camera": 39,
+        "screen": 36
+      }
+    },
+    "2016-03": {
+      "negativa": 31,
+      "neutral": 41,
+      "positiva": 375,
+      "aspectos": {
+        "price": 85,
+        "connectivity": 74,
+        "quality": 82,
+        "audio": 53,
+        "battery": 28,
+        "camera": 29,
+        "screen": 36
+      }
+    },
+    "2012-10": {
+      "negativa": 4,
+      "neutral": 2,
+      "positiva": 59,
+      "aspectos": {
+        "price": 21,
+        "connectivity": 22,
+        "quality": 22,
+        "audio": 7,
+        "battery": 10,
+        "camera": 11,
+        "screen": 11
+      }
+    },
+    "2011-03": {
+      "negativa": 3,
+      "neutral": 0,
+      "positiva": 33,
+      "aspectos": {
+        "price": 14,
+        "connectivity": 15,
+        "quality": 15,
+        "audio": 10,
+        "battery": 6,
+        "camera": 5,
+        "screen": 6
+      }
+    },
+    "2010-08": {
+      "negativa": 3,
+      "neutral": 2,
+      "positiva": 18,
+      "aspectos": {
+        "price": 13,
+        "connectivity": 6,
+        "quality": 8,
+        "audio": 7,
+        "battery": 4,
+        "camera": 4,
+        "screen": 6
+      }
+    },
+    "2011-02": {
+      "negativa": 5,
+      "neutral": 0,
+      "positiva": 44,
+      "aspectos": {
+        "price": 26,
+        "connectivity": 11,
+        "quality": 21,
+        "audio": 13,
+        "battery": 10,
+        "camera": 9,
+        "screen": 12
+      }
+    },
+    "2004-06": {
+      "negativa": 0,
+      "neutral": 0,
+      "positiva": 2,
+      "aspectos": {
+        "price": 2,
+        "connectivity": 1,
+        "quality": 2,
+        "audio": 0,
+        "battery": 0,
+        "camera": 1,
+        "screen": 0
+      }
+    },
+    "2011-05": {
+      "negativa": 7,
+      "neutral": 0,
+      "positiva": 31,
+      "aspectos": {
+        "price": 15,
+        "connectivity": 12,
+        "quality": 11,
+        "audio": 7,
+        "battery": 8,
+        "camera": 6,
+        "screen": 5
+      }
+    },
+    "2014-10": {
+      "negativa": 32,
+      "neutral": 27,
+      "positiva": 255,
+      "aspectos": {
+        "price": 72,
+        "connectivity": 63,
+        "quality": 44,
+        "audio": 35,
+        "battery": 31,
+        "camera": 19,
+        "screen": 22
+      }
+    },
+    "2011-12": {
+      "negativa": 6,
+      "neutral": 1,
+      "positiva": 82,
+      "aspectos": {
+        "price": 44,
+        "connectivity": 26,
+        "quality": 28,
+        "audio": 30,
+        "battery": 14,
+        "camera": 13,
+        "screen": 14
+      }
+    },
+    "2009-02": {
+      "negativa": 0,
+      "neutral": 0,
+      "positiva": 15,
+      "aspectos": {
+        "price": 5,
+        "connectivity": 3,
+        "quality": 3,
+        "audio": 3,
+        "battery": 2,
+        "camera": 5,
+        "screen": 5
+      }
+    },
+    "2012-01": {
+      "negativa": 7,
+      "neutral": 2,
+      "positiva": 84,
+      "aspectos": {
+        "price": 36,
+        "connectivity": 34,
+        "quality": 24,
+        "audio": 24,
+        "battery": 9,
+        "camera": 8,
+        "screen": 16
+      }
+    },
+    "2007-09": {
+      "negativa": 2,
+      "neutral": 0,
+      "positiva": 10,
+      "aspectos": {
+        "price": 5,
+        "connectivity": 5,
+        "quality": 4,
+        "audio": 4,
+        "battery": 0,
+        "camera": 2,
+        "screen": 4
+      }
+    },
+    "2007-05": {
+      "negativa": 0,
+      "neutral": 0,
+      "positiva": 9,
+      "aspectos": {
+        "price": 2,
+        "connectivity": 6,
+        "quality": 2,
+        "audio": 3,
+        "battery": 2,
+        "camera": 4,
+        "screen": 3
+      }
+    },
+    "2010-06": {
+      "negativa": 4,
+      "neutral": 2,
+      "positiva": 26,
+      "aspectos": {
+        "price": 13,
+        "connectivity": 13,
+        "quality": 9,
+        "audio": 7,
+        "battery": 7,
+        "camera": 9,
+        "screen": 4
+      }
+    },
+    "2006-06": {
+      "negativa": 0,
+      "neutral": 0,
+      "positiva": 4,
+      "aspectos": {
+        "price": 1,
+        "connectivity": 0,
+        "quality": 0,
+        "audio": 2,
+        "battery": 0,
+        "camera": 0,
+        "screen": 0
+      }
+    },
+    "2009-01": {
+      "negativa": 2,
+      "neutral": 2,
+      "positiva": 21,
+      "aspectos": {
+        "price": 11,
+        "connectivity": 10,
+        "quality": 6,
+        "audio": 7,
+        "battery": 3,
+        "camera": 5,
+        "screen": 7
+      }
+    },
+    "2011-11": {
+      "negativa": 8,
+      "neutral": 4,
+      "positiva": 56,
+      "aspectos": {
+        "price": 27,
+        "connectivity": 31,
+        "quality": 27,
+        "audio": 18,
+        "battery": 10,
+        "camera": 13,
+        "screen": 21
+      }
+    },
+    "2008-06": {
+      "negativa": 2,
+      "neutral": 0,
+      "positiva": 7,
+      "aspectos": {
+        "price": 2,
+        "connectivity": 4,
+        "quality": 4,
+        "audio": 3,
+        "battery": 2,
+        "camera": 2,
+        "screen": 3
+      }
+    },
+    "2011-10": {
+      "negativa": 8,
+      "neutral": 1,
+      "positiva": 39,
+      "aspectos": {
+        "price": 15,
+        "connectivity": 14,
+        "quality": 16,
+        "audio": 8,
+        "battery": 7,
+        "camera": 7,
+        "screen": 5
+      }
+    },
+    "2003-09": {
+      "negativa": 0,
+      "neutral": 0,
+      "positiva": 1,
+      "aspectos": {
+        "price": 1,
+        "connectivity": 0,
+        "quality": 1,
+        "audio": 0,
+        "battery": 0,
+        "camera": 1,
+        "screen": 0
+      }
+    },
+    "2011-07": {
+      "negativa": 9,
+      "neutral": 0,
+      "positiva": 37,
+      "aspectos": {
+        "price": 15,
+        "connectivity": 20,
+        "quality": 13,
+        "audio": 14,
+        "battery": 6,
+        "camera": 3,
+        "screen": 10
+      }
+    },
+    "2003-06": {
+      "negativa": 0,
+      "neutral": 0,
+      "positiva": 2,
+      "aspectos": {
+        "price": 0,
+        "connectivity": 2,
+        "quality": 0,
+        "audio": 1,
+        "battery": 1,
+        "camera": 0,
+        "screen": 0
+      }
+    },
+    "2013-07": {
+      "negativa": 12,
+      "neutral": 3,
+      "positiva": 144,
+      "aspectos": {
+        "price": 49,
+        "connectivity": 51,
+        "quality": 44,
+        "audio": 26,
+        "battery": 18,
+        "camera": 13,
+        "screen": 22
+      }
+    },
+    "2009-04": {
+      "negativa": 2,
+      "neutral": 0,
+      "positiva": 15,
+      "aspectos": {
+        "price": 6,
+        "connectivity": 8,
+        "quality": 3,
+        "audio": 6,
+        "battery": 1,
+        "camera": 1,
+        "screen": 5
+      }
+    },
+    "2012-06": {
+      "negativa": 9,
+      "neutral": 1,
+      "positiva": 67,
+      "aspectos": {
+        "price": 30,
+        "connectivity": 27,
+        "quality": 17,
+        "audio": 19,
+        "battery": 8,
+        "camera": 8,
+        "screen": 8
+      }
+    },
+    "2010-10": {
+      "negativa": 2,
+      "neutral": 1,
+      "positiva": 28,
+      "aspectos": {
+        "price": 11,
+        "connectivity": 12,
+        "quality": 7,
+        "audio": 8,
+        "battery": 4,
+        "camera": 3,
+        "screen": 6
+      }
+    },
+    "2013-11": {
+      "negativa": 18,
+      "neutral": 7,
+      "positiva": 168,
+      "aspectos": {
+        "price": 55,
+        "connectivity": 54,
+        "quality": 41,
+        "audio": 46,
+        "battery": 18,
+        "camera": 25,
+        "screen": 22
+      }
+    },
+    "2007-04": {
+      "negativa": 1,
+      "neutral": 0,
+      "positiva": 6,
+      "aspectos": {
+        "price": 3,
+        "connectivity": 1,
+        "quality": 2,
+        "audio": 1,
+        "battery": 1,
+        "camera": 3,
+        "screen": 2
+      }
+    },
+    "2007-03": {
+      "negativa": 0,
+      "neutral": 1,
+      "positiva": 5,
+      "aspectos": {
+        "price": 2,
+        "connectivity": 1,
+        "quality": 2,
+        "audio": 1,
+        "battery": 2,
+        "camera": 1,
+        "screen": 2
+      }
+    },
+    "2011-06": {
+      "negativa": 4,
+      "neutral": 0,
+      "positiva": 35,
+      "aspectos": {
+        "price": 14,
+        "connectivity": 15,
+        "quality": 7,
+        "audio": 10,
+        "battery": 10,
+        "camera": 7,
+        "screen": 4
+      }
+    },
+    "2009-06": {
+      "negativa": 0,
+      "neutral": 0,
+      "positiva": 20,
+      "aspectos": {
+        "price": 7,
+        "connectivity": 6,
+        "quality": 2,
+        "audio": 4,
+        "battery": 2,
+        "camera": 2,
+        "screen": 5
+      }
+    },
+    "2009-08": {
+      "negativa": 1,
+      "neutral": 0,
+      "positiva": 12,
+      "aspectos": {
+        "price": 6,
+        "connectivity": 2,
+        "quality": 3,
+        "audio": 3,
+        "battery": 4,
+        "camera": 4,
+        "screen": 3
+      }
+    },
+    "2008-08": {
+      "negativa": 0,
+      "neutral": 0,
+      "positiva": 9,
+      "aspectos": {
+        "price": 2,
+        "connectivity": 2,
+        "quality": 3,
+        "audio": 2,
+        "battery": 3,
+        "camera": 1,
+        "screen": 3
+      }
+    },
+    "2010-01": {
+      "negativa": 3,
+      "neutral": 0,
+      "positiva": 20,
+      "aspectos": {
+        "price": 11,
+        "connectivity": 3,
+        "quality": 6,
+        "audio": 5,
+        "battery": 5,
+        "camera": 4,
+        "screen": 5
+      }
+    },
+    "2009-03": {
+      "negativa": 3,
+      "neutral": 0,
+      "positiva": 18,
+      "aspectos": {
+        "price": 9,
+        "connectivity": 7,
+        "quality": 4,
+        "audio": 6,
+        "battery": 5,
+        "camera": 2,
+        "screen": 4
+      }
+    },
+    "2007-08": {
+      "negativa": 1,
+      "neutral": 1,
+      "positiva": 12,
+      "aspectos": {
+        "price": 5,
+        "connectivity": 4,
+        "quality": 3,
+        "audio": 3,
+        "battery": 2,
+        "camera": 1,
+        "screen": 3
+      }
+    },
+    "2008-07": {
+      "negativa": 0,
+      "neutral": 0,
+      "positiva": 11,
+      "aspectos": {
+        "price": 7,
+        "connectivity": 4,
+        "quality": 2,
+        "audio": 2,
+        "battery": 1,
+        "camera": 2,
+        "screen": 2
+      }
+    },
+    "2008-09": {
+      "negativa": 0,
+      "neutral": 0,
+      "positiva": 10,
+      "aspectos": {
+        "price": 7,
+        "connectivity": 4,
+        "quality": 4,
+        "audio": 5,
+        "battery": 4,
+        "camera": 2,
+        "screen": 4
+      }
+    },
+    "2010-07": {
+      "negativa": 1,
+      "neutral": 0,
+      "positiva": 20,
+      "aspectos": {
+        "price": 9,
+        "connectivity": 5,
+        "quality": 7,
+        "audio": 2,
+        "battery": 2,
+        "camera": 5,
+        "screen": 5
+      }
+    },
+    "2004-09": {
+      "negativa": 3,
+      "neutral": 0,
+      "positiva": 2,
+      "aspectos": {
+        "price": 2,
+        "connectivity": 2,
+        "quality": 1,
+        "audio": 1,
+        "battery": 1,
+        "camera": 2,
+        "screen": 2
+      }
+    },
+    "2008-04": {
+      "negativa": 0,
+      "neutral": 0,
+      "positiva": 14,
+      "aspectos": {
+        "price": 7,
+        "connectivity": 3,
+        "quality": 3,
+        "audio": 5,
+        "battery": 1,
+        "camera": 1,
+        "screen": 2
+      }
+    },
+    "2008-12": {
+      "negativa": 0,
+      "neutral": 0,
+      "positiva": 13,
+      "aspectos": {
+        "price": 6,
+        "connectivity": 9,
+        "quality": 5,
+        "audio": 4,
+        "battery": 3,
+        "camera": 2,
+        "screen": 6
+      }
+    },
+    "2007-06": {
+      "negativa": 0,
+      "neutral": 0,
+      "positiva": 4,
+      "aspectos": {
+        "price": 2,
+        "connectivity": 1,
+        "quality": 2,
+        "audio": 0,
+        "battery": 1,
+        "camera": 2,
+        "screen": 0
+      }
+    },
+    "2008-11": {
+      "negativa": 1,
+      "neutral": 0,
+      "positiva": 10,
+      "aspectos": {
+        "price": 5,
+        "connectivity": 4,
+        "quality": 5,
+        "audio": 2,
+        "battery": 3,
+        "camera": 2,
+        "screen": 3
+      }
+    },
+    "2011-01": {
+      "negativa": 7,
+      "neutral": 0,
+      "positiva": 40,
+      "aspectos": {
+        "price": 20,
+        "connectivity": 11,
+        "quality": 13,
+        "audio": 11,
+        "battery": 7,
+        "camera": 6,
+        "screen": 12
+      }
+    },
+    "2010-04": {
+      "negativa": 2,
+      "neutral": 0,
+      "positiva": 21,
+      "aspectos": {
+        "price": 14,
+        "connectivity": 9,
+        "quality": 9,
+        "audio": 9,
+        "battery": 0,
+        "camera": 6,
+        "screen": 4
+      }
+    },
+    "2008-10": {
+      "negativa": 0,
+      "neutral": 0,
+      "positiva": 10,
+      "aspectos": {
+        "price": 5,
+        "connectivity": 3,
+        "quality": 2,
+        "audio": 3,
+        "battery": 1,
+        "camera": 4,
+        "screen": 0
+      }
+    },
+    "2004-07": {
+      "negativa": 0,
+      "neutral": 0,
+      "positiva": 1,
+      "aspectos": {
+        "price": 1,
+        "connectivity": 1,
+        "quality": 0,
+        "audio": 0,
+        "battery": 1,
+        "camera": 0,
+        "screen": 0
+      }
+    },
+    "2005-07": {
+      "negativa": 0,
+      "neutral": 0,
+      "positiva": 6,
+      "aspectos": {
+        "price": 2,
+        "connectivity": 2,
+        "quality": 2,
+        "audio": 3,
+        "battery": 3,
+        "camera": 2,
+        "screen": 4
+      }
+    },
+    "2010-05": {
+      "negativa": 4,
+      "neutral": 0,
+      "positiva": 12,
+      "aspectos": {
+        "price": 5,
+        "connectivity": 7,
+        "quality": 6,
+        "audio": 5,
+        "battery": 1,
+        "camera": 1,
+        "screen": 0
+      }
+    },
+    "2005-06": {
+      "negativa": 0,
+      "neutral": 0,
+      "positiva": 2,
+      "aspectos": {
+        "price": 2,
+        "connectivity": 0,
+        "quality": 2,
+        "audio": 1,
+        "battery": 0,
+        "camera": 0,
+        "screen": 0
+      }
+    },
+    "2006-11": {
+      "negativa": 0,
+      "neutral": 0,
+      "positiva": 5,
+      "aspectos": {
+        "price": 3,
+        "connectivity": 1,
+        "quality": 4,
+        "audio": 4,
+        "battery": 1,
+        "camera": 0,
+        "screen": 0
+      }
+    },
+    "2009-12": {
+      "negativa": 3,
+      "neutral": 0,
+      "positiva": 22,
+      "aspectos": {
+        "price": 7,
+        "connectivity": 7,
+        "quality": 5,
+        "audio": 5,
+        "battery": 4,
+        "camera": 4,
+        "screen": 5
+      }
+    },
+    "2005-08": {
+      "negativa": 0,
+      "neutral": 0,
+      "positiva": 2,
+      "aspectos": {
+        "price": 0,
+        "connectivity": 1,
+        "quality": 0,
+        "audio": 1,
+        "battery": 2,
+        "camera": 1,
+        "screen": 0
+      }
+    },
+    "2005-12": {
+      "negativa": 0,
+      "neutral": 0,
+      "positiva": 6,
+      "aspectos": {
+        "price": 4,
+        "connectivity": 0,
+        "quality": 2,
+        "audio": 3,
+        "battery": 1,
+        "camera": 1,
+        "screen": 3
+      }
+    },
+    "2006-12": {
+      "negativa": 1,
+      "neutral": 0,
+      "positiva": 1,
+      "aspectos": {
+        "price": 1,
+        "connectivity": 1,
+        "quality": 0,
+        "audio": 1,
+        "battery": 0,
+        "camera": 1,
+        "screen": 1
+      }
+    },
+    "2009-05": {
+      "negativa": 1,
+      "neutral": 0,
+      "positiva": 15,
+      "aspectos": {
+        "price": 5,
+        "connectivity": 7,
+        "quality": 6,
+        "audio": 4,
+        "battery": 0,
+        "camera": 1,
+        "screen": 2
+      }
+    },
+    "2001-11": {
+      "negativa": 0,
+      "neutral": 0,
+      "positiva": 1,
+      "aspectos": {
+        "price": 0,
+        "connectivity": 0,
+        "quality": 0,
+        "audio": 0,
+        "battery": 0,
+        "camera": 0,
+        "screen": 0
+      }
+    },
+    "2003-10": {
+      "negativa": 1,
+      "neutral": 1,
+      "positiva": 0,
+      "aspectos": {
+        "price": 0,
+        "connectivity": 1,
+        "quality": 0,
+        "audio": 0,
+        "battery": 0,
+        "camera": 0,
+        "screen": 0
+      }
+    },
+    "2009-10": {
+      "negativa": 1,
+      "neutral": 1,
+      "positiva": 8,
+      "aspectos": {
+        "price": 5,
+        "connectivity": 4,
+        "quality": 3,
+        "audio": 2,
+        "battery": 0,
+        "camera": 0,
+        "screen": 0
+      }
+    },
+    "2007-11": {
+      "negativa": 3,
+      "neutral": 1,
+      "positiva": 14,
+      "aspectos": {
+        "price": 10,
+        "connectivity": 3,
+        "quality": 7,
+        "audio": 6,
+        "battery": 5,
+        "camera": 1,
+        "screen": 2
+      }
+    },
+    "2005-10": {
+      "negativa": 2,
+      "neutral": 0,
+      "positiva": 2,
+      "aspectos": {
+        "price": 1,
+        "connectivity": 2,
+        "quality": 2,
+        "audio": 2,
+        "battery": 0,
+        "camera": 0,
+        "screen": 0
+      }
+    },
+    "2007-01": {
+      "negativa": 1,
+      "neutral": 0,
+      "positiva": 18,
+      "aspectos": {
+        "price": 7,
+        "connectivity": 6,
+        "quality": 3,
+        "audio": 3,
+        "battery": 2,
+        "camera": 2,
+        "screen": 3
+      }
+    },
+    "2005-04": {
+      "negativa": 1,
+      "neutral": 0,
+      "positiva": 1,
+      "aspectos": {
+        "price": 1,
+        "connectivity": 0,
+        "quality": 1,
+        "audio": 0,
+        "battery": 1,
+        "camera": 1,
+        "screen": 0
+      }
+    },
+    "2006-08": {
+      "negativa": 0,
+      "neutral": 0,
+      "positiva": 6,
+      "aspectos": {
+        "price": 3,
+        "connectivity": 3,
+        "quality": 2,
+        "audio": 1,
+        "battery": 1,
+        "camera": 1,
+        "screen": 1
+      }
+    },
+    "2008-05": {
+      "negativa": 1,
+      "neutral": 0,
+      "positiva": 12,
+      "aspectos": {
+        "price": 3,
+        "connectivity": 7,
+        "quality": 3,
+        "audio": 3,
+        "battery": 3,
+        "camera": 5,
+        "screen": 1
+      }
+    },
+    "2007-02": {
+      "negativa": 0,
+      "neutral": 0,
+      "positiva": 8,
+      "aspectos": {
+        "price": 3,
+        "connectivity": 2,
+        "quality": 2,
+        "audio": 3,
+        "battery": 3,
+        "camera": 1,
+        "screen": 2
+      }
+    },
+    "2007-12": {
+      "negativa": 0,
+      "neutral": 0,
+      "positiva": 15,
+      "aspectos": {
+        "price": 7,
+        "connectivity": 3,
+        "quality": 6,
+        "audio": 4,
+        "battery": 2,
+        "camera": 4,
+        "screen": 4
+      }
+    },
+    "2005-11": {
+      "negativa": 0,
+      "neutral": 0,
+      "positiva": 4,
+      "aspectos": {
+        "price": 1,
+        "connectivity": 0,
+        "quality": 0,
+        "audio": 1,
+        "battery": 0,
+        "camera": 0,
+        "screen": 0
+      }
+    },
+    "2009-09": {
+      "negativa": 0,
+      "neutral": 0,
+      "positiva": 21,
+      "aspectos": {
+        "price": 9,
+        "connectivity": 6,
+        "quality": 8,
+        "audio": 4,
+        "battery": 3,
+        "camera": 5,
+        "screen": 4
+      }
+    },
+    "2006-03": {
+      "negativa": 0,
+      "neutral": 0,
+      "positiva": 7,
+      "aspectos": {
+        "price": 5,
+        "connectivity": 4,
+        "quality": 1,
+        "audio": 3,
+        "battery": 1,
+        "camera": 2,
+        "screen": 1
+      }
+    },
+    "2008-01": {
+      "negativa": 3,
+      "neutral": 0,
+      "positiva": 7,
+      "aspectos": {
+        "price": 2,
+        "connectivity": 4,
+        "quality": 2,
+        "audio": 2,
+        "battery": 2,
+        "camera": 2,
+        "screen": 0
+      }
+    },
+    "2005-09": {
+      "negativa": 1,
+      "neutral": 0,
+      "positiva": 3,
+      "aspectos": {
+        "price": 2,
+        "connectivity": 1,
+        "quality": 0,
+        "audio": 0,
+        "battery": 0,
+        "camera": 0,
+        "screen": 0
+      }
+    },
+    "2007-07": {
+      "negativa": 0,
+      "neutral": 1,
+      "positiva": 9,
+      "aspectos": {
+        "price": 1,
+        "connectivity": 2,
+        "quality": 3,
+        "audio": 3,
+        "battery": 2,
+        "camera": 0,
+        "screen": 1
+      }
+    },
+    "2008-03": {
+      "negativa": 1,
+      "neutral": 2,
+      "positiva": 10,
+      "aspectos": {
+        "price": 4,
+        "connectivity": 2,
+        "quality": 3,
+        "audio": 4,
+        "battery": 1,
+        "camera": 2,
+        "screen": 2
+      }
+    },
+    "2006-10": {
+      "negativa": 2,
+      "neutral": 0,
+      "positiva": 2,
+      "aspectos": {
+        "price": 2,
+        "connectivity": 1,
+        "quality": 3,
+        "audio": 1,
+        "battery": 1,
+        "camera": 2,
+        "screen": 3
+      }
+    },
+    "2006-09": {
+      "negativa": 0,
+      "neutral": 0,
+      "positiva": 4,
+      "aspectos": {
+        "price": 2,
+        "connectivity": 1,
+        "quality": 2,
+        "audio": 1,
+        "battery": 3,
+        "camera": 1,
+        "screen": 1
+      }
+    },
+    "2006-01": {
+      "negativa": 1,
+      "neutral": 0,
+      "positiva": 2,
+      "aspectos": {
+        "price": 2,
+        "connectivity": 1,
+        "quality": 2,
+        "audio": 2,
+        "battery": 2,
+        "camera": 1,
+        "screen": 2
+      }
+    },
+    "2007-10": {
+      "negativa": 0,
+      "neutral": 0,
+      "positiva": 4,
+      "aspectos": {
+        "price": 1,
+        "connectivity": 0,
+        "quality": 1,
+        "audio": 2,
+        "battery": 0,
+        "camera": 0,
+        "screen": 1
+      }
+    },
+    "2005-01": {
+      "negativa": 0,
+      "neutral": 0,
+      "positiva": 2,
+      "aspectos": {
+        "price": 1,
+        "connectivity": 1,
+        "quality": 0,
+        "audio": 2,
+        "battery": 1,
+        "camera": 1,
+        "screen": 0
+      }
+    },
+    "2006-05": {
+      "negativa": 0,
+      "neutral": 0,
+      "positiva": 1,
+      "aspectos": {
+        "price": 1,
+        "connectivity": 0,
+        "quality": 0,
+        "audio": 0,
+        "battery": 0,
+        "camera": 0,
+        "screen": 0
+      }
+    },
+    "2006-02": {
+      "negativa": 2,
+      "neutral": 0,
+      "positiva": 0,
+      "aspectos": {
+        "price": 1,
+        "connectivity": 0,
+        "quality": 0,
+        "audio": 0,
+        "battery": 1,
+        "camera": 0,
+        "screen": 1
+      }
+    },
+    "2004-10": {
+      "negativa": 1,
+      "neutral": 0,
+      "positiva": 0,
+      "aspectos": {
+        "price": 0,
+        "connectivity": 0,
+        "quality": 0,
+        "audio": 0,
+        "battery": 0,
+        "camera": 0,
+        "screen": 0
+      }
+    },
+    "2005-03": {
+      "negativa": 0,
+      "neutral": 0,
+      "positiva": 2,
+      "aspectos": {
+        "price": 1,
+        "connectivity": 1,
+        "quality": 1,
+        "audio": 0,
+        "battery": 0,
+        "camera": 1,
+        "screen": 1
+      }
+    },
+    "2004-08": {
+      "negativa": 0,
+      "neutral": 1,
+      "positiva": 1,
+      "aspectos": {
+        "price": 0,
+        "connectivity": 2,
+        "quality": 0,
+        "audio": 0,
+        "battery": 0,
+        "camera": 0,
+        "screen": 0
+      }
+    },
+    "2003-07": {
+      "negativa": 1,
+      "neutral": 0,
+      "positiva": 0,
+      "aspectos": {
+        "price": 0,
+        "connectivity": 1,
+        "quality": 0,
+        "audio": 0,
+        "battery": 0,
+        "camera": 0,
+        "screen": 0
+      }
+    },
+    "2002-08": {
+      "negativa": 0,
+      "neutral": 0,
+      "positiva": 1,
+      "aspectos": {
+        "price": 0,
+        "connectivity": 0,
+        "quality": 1,
+        "audio": 1,
+        "battery": 0,
+        "camera": 0,
+        "screen": 0
+      }
+    },
+    "2004-01": {
+      "negativa": 0,
+      "neutral": 0,
+      "positiva": 2,
+      "aspectos": {
+        "price": 1,
+        "connectivity": 1,
+        "quality": 1,
+        "audio": 2,
+        "battery": 0,
+        "camera": 0,
+        "screen": 0
+      }
+    },
+    "2003-11": {
+      "negativa": 0,
+      "neutral": 0,
+      "positiva": 2,
+      "aspectos": {
+        "price": 2,
+        "connectivity": 2,
+        "quality": 1,
+        "audio": 0,
+        "battery": 0,
+        "camera": 2,
+        "screen": 1
+      }
+    },
+    "2001-12": {
+      "negativa": 0,
+      "neutral": 0,
+      "positiva": 2,
+      "aspectos": {
+        "price": 0,
+        "connectivity": 0,
+        "quality": 1,
+        "audio": 1,
+        "battery": 0,
+        "camera": 0,
+        "screen": 1
+      }
+    },
+    "2004-11": {
+      "negativa": 1,
+      "neutral": 0,
+      "positiva": 2,
+      "aspectos": {
+        "price": 3,
+        "connectivity": 2,
+        "quality": 2,
+        "audio": 1,
+        "battery": 0,
+        "camera": 1,
+        "screen": 1
+      }
+    },
+    "2006-07": {
+      "negativa": 0,
+      "neutral": 0,
+      "positiva": 2,
+      "aspectos": {
+        "price": 1,
+        "connectivity": 0,
+        "quality": 0,
+        "audio": 0,
+        "battery": 0,
+        "camera": 1,
+        "screen": 0
+      }
+    },
+    "2002-11": {
+      "negativa": 0,
+      "neutral": 0,
+      "positiva": 1,
+      "aspectos": {
+        "price": 0,
+        "connectivity": 1,
+        "quality": 1,
+        "audio": 1,
+        "battery": 0,
+        "camera": 0,
+        "screen": 0
+      }
+    },
+    "2001-01": {
+      "negativa": 0,
+      "neutral": 0,
+      "positiva": 1,
+      "aspectos": {
+        "price": 0,
+        "connectivity": 1,
+        "quality": 0,
+        "audio": 0,
+        "battery": 1,
+        "camera": 0,
+        "screen": 0
+      }
+    },
+    "2001-03": {
+      "negativa": 1,
+      "neutral": 0,
+      "positiva": 0,
+      "aspectos": {
+        "price": 1,
+        "connectivity": 0,
+        "quality": 1,
+        "audio": 0,
+        "battery": 0,
+        "camera": 0,
+        "screen": 0
+      }
+    },
+    "2002-06": {
+      "negativa": 0,
+      "neutral": 0,
+      "positiva": 1,
+      "aspectos": {
+        "price": 0,
+        "connectivity": 0,
+        "quality": 0,
+        "audio": 0,
+        "battery": 0,
+        "camera": 0,
+        "screen": 0
+      }
+    },
+    "2002-12": {
+      "negativa": 0,
+      "neutral": 0,
+      "positiva": 1,
+      "aspectos": {
+        "price": 1,
+        "connectivity": 0,
+        "quality": 0,
+        "audio": 0,
+        "battery": 0,
+        "camera": 0,
+        "screen": 0
+      }
+    },
+    "2002-09": {
+      "negativa": 0,
+      "neutral": 0,
+      "positiva": 1,
+      "aspectos": {
+        "price": 1,
+        "connectivity": 0,
+        "quality": 0,
+        "audio": 1,
+        "battery": 0,
+        "camera": 0,
+        "screen": 1
+      }
+    },
+    "2005-05": {
+      "negativa": 0,
+      "neutral": 0,
+      "positiva": 1,
+      "aspectos": {
+        "price": 0,
+        "connectivity": 1,
+        "quality": 1,
+        "audio": 1,
+        "battery": 0,
+        "camera": 0,
+        "screen": 0
+      }
+    }
+  },
+  "top_unigramas": [
+    [
+      "not",
+      40186
+    ],
+    [
+      "great",
+      15017
+    ],
+    [
+      "one",
+      12165
+    ],
+    [
+      "good",
+      10918
+    ],
+    [
+      "use",
+      10712
+    ],
+    [
+      "like",
+      9383
+    ],
+    [
+      "works",
+      8777
+    ],
+    [
+      "well",
+      8651
+    ],
+    [
+      "would",
+      8204
+    ],
+    [
+      "no",
+      8152
+    ],
+    [
+      "get",
+      7159
+    ],
+    [
+      "work",
+      6748
+    ],
+    [
+      "quality",
+      6640
+    ],
+    [
+      "easy",
+      6381
+    ],
+    [
+      "sound",
+      6247
+    ],
+    [
+      "product",
+      5937
+    ],
+    [
+      "case",
+      5917
+    ],
+    [
+      "price",
+      5609
+    ],
+    [
+      "time",
+      5442
+    ],
+    [
+      "really",
+      5379
+    ],
+    [
+      "love",
+      5182
+    ],
+    [
+      "also",
+      5124
+    ],
+    [
+      "camera",
+      4790
+    ],
+    [
+      "bought",
+      4718
+    ],
+    [
+      "much",
+      4704
+    ],
+    [
+      "nice",
+      4485
+    ],
+    [
+      "even",
+      4242
+    ],
+    [
+      "little",
+      4215
+    ],
+    [
+      "used",
+      4166
+    ],
+    [
+      "better",
+      4114
+    ]
+  ],
+  "top_bigramas": [
+    [
+      "works great",
+      2305
+    ],
+    [
+      "not work",
+      1693
+    ],
+    [
+      "works well",
+      1482
+    ],
+    [
+      "sound quality",
+      1318
+    ],
+    [
+      "easy use",
+      1108
+    ],
+    [
+      "great product",
+      901
+    ],
+    [
+      "battery life",
+      901
+    ],
+    [
+      "not get",
+      821
+    ],
+    [
+      "easy install",
+      796
+    ],
+    [
+      "would not",
+      791
+    ],
+    [
+      "highly recommend",
+      737
+    ],
+    [
+      "great price",
+      724
+    ],
+    [
+      "not use",
+      709
+    ],
+    [
+      "well made",
+      701
+    ],
+    [
+      "good quality",
+      699
+    ],
+    [
+      "not even",
+      669
+    ],
+    [
+      "not know",
+      663
+    ],
+    [
+      "much better",
+      656
+    ],
+    [
+      "not sure",
+      639
+    ],
+    [
+      "easy set",
+      589
+    ],
+    [
+      "no issues",
+      584
+    ],
+    [
+      "would recommend",
+      577
+    ],
+    [
+      "not want",
+      574
+    ],
+    [
+      "work well",
+      562
+    ],
+    [
+      "not like",
+      556
+    ],
+    [
+      "really like",
+      528
+    ],
+    [
+      "make sure",
+      528
+    ],
+    [
+      "no problems",
+      520
+    ],
+    [
+      "not really",
+      516
+    ],
+    [
+      "works fine",
+      515
+    ]
+  ],
+  "top_trigramas": [
+    [
+      "would not recommend",
+      138
+    ],
+    [
+      "would highly recommend",
+      127
+    ],
+    [
+      "would definitely recommend",
+      126
+    ],
+    [
+      "sound quality good",
+      126
+    ],
+    [
+      "not go wrong",
+      124
+    ],
+    [
+      "not work well",
+      124
+    ],
+    [
+      "not big deal",
+      109
+    ],
+    [
+      "works like charm",
+      102
+    ],
+    [
+      "not waste money",
+      98
+    ],
+    [
+      "sound quality great",
+      91
+    ],
+    [
+      "would recommend anyone",
+      89
+    ],
+    [
+      "could not get",
+      88
+    ],
+    [
+      "blu ray player",
+      87
+    ],
+    [
+      "not last long",
+      86
+    ],
+    [
+      "great sound quality",
+      86
+    ],
+    [
+      "last long time",
+      85
+    ],
+    [
+      "works really well",
+      80
+    ],
+    [
+      "good sound quality",
+      75
+    ],
+    [
+      "not beat price",
+      74
+    ],
+    [
+      "worth every penny",
+      72
+    ],
+    [
+      "highly recommend product",
+      71
+    ],
+    [
+      "sound quality not",
+      70
+    ],
+    [
+      "gets job done",
+      68
+    ],
+    [
+      "long battery life",
+      67
+    ],
+    [
+      "micro sd card",
+      66
+    ],
+    [
+      "buy another one",
+      65
+    ],
+    [
+      "not work not",
+      64
+    ],
+    [
+      "thing not like",
+      63
+    ],
+    [
+      "well worth money",
+      62
+    ],
+    [
+      "kindle fire hd",
+      61
+    ]
+  ]
+}

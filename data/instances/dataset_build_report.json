@@ -1,0 +1,30 @@
+{
+  "created_utc": "2026-12-01T02:07:01.374132+00:00",
+  "category": "Electronics",
+  "source": "https://mcauleylab.ucsd.edu/public_datasets/data/amazon_2023/raw/review_categories/Electronics.jsonl.gz",
+  "seed": 42,
+  "sampling_strategy": "nested_deterministic_without_replacement",
+  "extraction_stats": {
+    "raw_lines_read": 1000220,
+    "valid_kept": 1000000,
+    "discarded_json_error": 0,
+    "discarded_empty_text": 220,
+    "discarded_invalid_rating": 0,
+    "discarded_invalid_timestamp": 0,
+    "extraction_seconds": 276.33
+  },
+  "files": {
+    "I1_electronics_50k.jsonl": {
+      "size_mb": 19.45,
+      "sha256": "e1a3338d46d37f59827a5180f2f45f6a4936033ec00bbc387274d8fc10b09dad"
+    },
+    "I2_electronics_250k.jsonl": {
+      "size_mb": 96.59,
+      "sha256": "b3ef3d9837ea1800f3a1d62b1e82fafb133b9aaff463fc2fab616183a9767cce"
+    },
+    "I3_electronics_1M.jsonl": {
+      "size_mb": 387.97,
+      "sha256": "015f27586f3946ef309f7d5d24f6998dca2253ec436f8a90fdf6382485adf00a"
+    }
+  }
+}

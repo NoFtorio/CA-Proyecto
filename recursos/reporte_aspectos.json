@@ -1,0 +1,56 @@
+{
+  "creado_utc": "2026-12-05T06:48:32.773816+00:00",
+  "archivo": "aspectos_electronics.json",
+  "categoria": "Electronics",
+  "total_aspectos": 7,
+  "total_unigramas": 89,
+  "total_bigramas": 39,
+  "total_terminos": 128,
+  "validaciones": {
+    "sin_stopwords": true,
+    "formato_minusculas_estricto": true,
+    "sin_duplicados_internos_ni_cruzados": true
+  },
+  "detalle_por_aspecto": {
+    "price": {
+      "unigramas": 13,
+      "bigramas": 9,
+      "total": 22
+    },
+    "connectivity": {
+      "unigramas": 20,
+      "bigramas": 5,
+      "total": 25
+    },
+    "quality": {
+      "unigramas": 12,
+      "bigramas": 6,
+      "total": 18
+    },
+    "audio": {
+      "unigramas": 16,
+      "bigramas": 5,
+      "total": 21
+    },
+    "battery": {
+      "unigramas": 6,
+      "bigramas": 5,
+      "total": 11
+    },
+    "camera": {
+      "unigramas": 10,
+      "bigramas": 3,
+      "total": 13
+    },
+    "screen": {
+      "unigramas": 12,
+      "bigramas": 6,
+      "total": 18
+    }
+  },
+  "sha256_recursos_sellados": {
+    "stopwords_en.txt": "441a620d5d53598bf2142ff5b5ef4fe7cc9ef0c3db87ad5c820ab0e53f75eb16",
+    "lexicon_sentimiento.json": "2c5ae9e38aa424a6c052f88f2cdbf23dcd706c88956450c528d974cd807401e7",
+    "aspectos_electronics.json": "feded677535715b9e7a947f420940b1677d5ab7575fa8527b3dc3c226159dc0a"
+  }
+}

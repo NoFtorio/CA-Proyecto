@@ -1,0 +1,141 @@
+{
+  "I1": {
+    "instancia": "I1",
+    "total_resenas": 50000,
+    "concordancia_predicciones_pct": 71.65,
+    "ambos_aciertan": 34051,
+    "ambos_aciertan_pct": 68.1,
+    "ambos_fallan": 3765,
+    "ambos_fallan_pct": 7.53,
+    "solo_bert_acierta": 8627,
+    "solo_bert_acierta_pct": 17.25,
+    "solo_lexico_acierta": 3557,
+    "solo_lexico_acierta_pct": 7.11,
+    "ejemplos_neutral_ambos_fallan": [
+      {
+        "indice": 128,
+        "rating": 3.0,
+        "real": "neutral",
+        "pred_lexico_base": "positiva",
+        "pred_bert": "negativa",
+        "texto": "Keeps falling off from the wall outlet and is never able to hold off for too long. Performance otherwise is good as the usb charging is faster than the usual charger"
+      },
+      {
+        "indice": 133,
+        "rating": 3.0,
+        "real": "neutral",
+        "pred_lexico_base": "positiva",
+        "pred_bert": "negativa",
+        "texto": "Wouldn’t format, not in my dash cam or laptop. Went to the store and bought another (same size and brand) and it worked just fine."
+      },
+      {
+        "indice": 134,
+        "rating": 3.0,
+        "real": "neutral",
+        "pred_lexico_base": "negativa",
+        "pred_bert": "negativa",
+        "texto": "Problem is, it's supposed to be able to link with my phone. It doesn't"
+      },
+      {
+        "indice": 146,
+        "rating": 3.0,
+        "real": "neutral",
+        "pred_lexico_base": "positiva",
+        "pred_bert": "negativa",
+        "texto": "Did not work as it is advertised. Was told it would fit my vehicle, did not recommend any additional items and as item was received did not work with my truck"
+      },
+      {
+        "indice": 271,
+        "rating": 3.0,
+        "real": "neutral",
+        "pred_lexico_base": "positiva",
+        "pred_bert": "negativa",
+        "texto": "I thought it’ll be good to have to protect my NEW IPAD but within 6 months, the back of my IPad is scratched up and very much faded!!!!"
+      }
+    ],
+    "ejemplos_negativa_ambos_fallan": [
+      {
+        "indice": 121,
+        "rating": 1.0,
+        "real": "negativa",
+        "pred_lexico_base": "neutral",
+        "pred_bert": "positiva",
+        "texto": "I bought this for my keyboard on my laptop, and there wasn't enough power."
+      },
+      {
+        "indice": 298,
+        "rating": 2.0,
+        "real": "negativa",
+        "pred_lexico_base": "positiva",
+        "pred_bert": "neutral",
+        "texto": "Not sure I like it I had a more study one for my smaller gps but this one is not as study."
+      },
+      {
+        "indice": 591,
+        "rating": 1.0,
+        "real": "negativa",
+        "pred_lexico_base": "positiva",
+        "pred_bert": "neutral",
+        "texto": "I got these for my husband. He works construction and gets many calls a day so these are great. Unfortunately they have already went out. I wouldn't recommend these if you work outside and sweat a lot. He loved them when they worked, but they only lasted a little while."
+      },
+      {
+        "indice": 648,
+        "rating": 2.0,
+        "real": "negativa",
+        "pred_lexico_base": "positiva",
+        "pred_bert": "neutral",
+        "texto": "I'm a Sangean fan. I have a desktop model in my bedroom and living room, both of which are excellent. This radio, however, misses the mark. There are cheaper radios in this class that deliver MUCH better sound and performance. Do yourself a favor and keep looking."
+      },
+      {
+        "indice": 658,
+        "rating": 1.0,
+        "real": "negativa",
+        "pred_lexico_base": "positiva",
+        "pred_bert": "neutral",
+        "texto": "No adjustments, sound quality is not great, serviceable but not great."
+      }
+    ],
+    "ejemplos_negativa_bert_rescata": [
+      {
+        "indice": 28,
+        "rating": 1.0,
+        "real": "negativa",
+        "pred_lexico_base": "positiva",
+        "pred_bert": "negativa",
+        "texto": "Actually threw all of these away... they shocked me when I plugged the usb into it. SUPER no good. Would rate ZERO if I could."
+      },
+      {
+        "indice": 42,
+        "rating": 1.0,
+        "real": "negativa",
+        "pred_lexico_base": "positiva",
+        "pred_bert": "negativa",
+        "texto": "Bought a book from amazon days ago and still can't read it on the kindle. have been to u-tube, google, everywhere..no help..the book shows on kindle, but always asks do I want to stop download? I click no. does it take hours to download books? I'm on WIFI...HELP!!!"
+      },
+      {
+        "indice": 77,
+        "rating": 2.0,
+        "real": "negativa",
+        "pred_lexico_base": "positiva",
+        "pred_bert": "negativa",
+        "texto": "Not pleased with the volume level as this speaker is not loud nor has booming bass like the description said"
+      },
+      {
+        "indice": 155,
+        "rating": 1.0,
+        "real": "negativa",
+        "pred_lexico_base": "positiva",
+        "pred_bert": "negativa",
+        "texto": "At first I was excited to get this as a gift for my husband. I’m embarrassed. This Erasky 1000GB Flashdrive did not work. It was a huge waste of money."
+      },
+      {
+        "indice": 168,
+        "rating": 1.0,
+        "real": "negativa",
+        "pred_lexico_base": "positiva",
+        "pred_bert": "negativa",
+        "texto": "Too big and doesn't align with my RCA 10.1 . Came with dry cloth to clean. Another brand I bought for our smaller tablet is much easier to install and fit perfectly on the other tablet."
+      }
+    ]
+  }
+}

@@ -1,0 +1,237 @@
+{
+  "I1__lexico_base": {
+    "instancia": "I1",
+    "modelo": "lexico_base",
+    "n_eval": 50000,
+    "matriz_confusion": {
+      "negativa": {
+        "negativa": 2531,
+        "neutral": 986,
+        "positiva": 3484
+      },
+      "neutral": {
+        "negativa": 615,
+        "neutral": 373,
+        "positiva": 2615
+      },
+      "positiva": {
+        "negativa": 1774,
+        "neutral": 2918,
+        "positiva": 34704
+      }
+    },
+    "metricas": {
+      "total": 50000,
+      "accuracy": 0.75216,
+      "f1_macro": 0.46158201905313123,
+      "por_clase": {
+        "negativa": {
+          "soporte": 7001,
+          "precision": 0.5144308943089431,
+          "recall": 0.36151978288815884,
+          "f1": 0.4246288063081956
+        },
+        "neutral": {
+          "soporte": 3603,
+          "precision": 0.08721066167874679,
+          "recall": 0.1035248404107688,
+          "f1": 0.09467005076142132
+        },
+        "positiva": {
+          "soporte": 39396,
+          "precision": 0.8505256966399529,
+          "recall": 0.8809016143770941,
+          "f1": 0.8654472000897767
+        }
+      }
+    }
+  },
+  "I1__lexico_neg_dom": {
+    "instancia": "I1",
+    "modelo": "lexico_neg_dom",
+    "n_eval": 50000,
+    "matriz_confusion": {
+      "negativa": {
+        "negativa": 4168,
+        "neutral": 668,
+        "positiva": 2165
+      },
+      "neutral": {
+        "negativa": 1128,
+        "neutral": 353,
+        "positiva": 2122
+      },
+      "positiva": {
+        "negativa": 2762,
+        "neutral": 2908,
+        "positiva": 33726
+      }
+    },
+    "metricas": {
+      "total": 50000,
+      "accuracy": 0.76494,
+      "f1_macro": 0.5062203210340229,
+      "por_clase": {
+        "negativa": {
+          "soporte": 7001,
+          "precision": 0.5172499379498635,
+          "recall": 0.5953435223539494,
+          "f1": 0.5535560130154725
+        },
+        "neutral": {
+          "soporte": 3603,
+          "precision": 0.08984474420972258,
+          "recall": 0.09797391063003053,
+          "f1": 0.09373340414232607
+        },
+        "positiva": {
+          "soporte": 39396,
+          "precision": 0.8872227922026675,
+          "recall": 0.8560767590618337,
+          "f1": 0.8713715459442701
+        }
+      }
+    }
+  },
+  "I1__lexico_neg_dom_banda": {
+    "instancia": "I1",
+    "modelo": "lexico_neg_dom_banda",
+    "n_eval": 50000,
+    "matriz_confusion": {
+      "negativa": {
+        "negativa": 3708,
+        "neutral": 1310,
+        "positiva": 1983
+      },
+      "neutral": {
+        "negativa": 916,
+        "neutral": 673,
+        "positiva": 2014
+      },
+      "positiva": {
+        "negativa": 2005,
+        "neutral": 4125,
+        "positiva": 33266
+      }
+    },
+    "metricas": {
+      "total": 50000,
+      "accuracy": 0.75294,
+      "f1_macro": 0.5168650335210073,
+      "por_clase": {
+        "negativa": {
+          "soporte": 7001,
+          "precision": 0.5593603861819278,
+          "recall": 0.5296386230538495,
+          "f1": 0.5440939104915627
+        },
+        "neutral": {
+          "soporte": 3603,
+          "precision": 0.1101833660772757,
+          "recall": 0.1867887871218429,
+          "f1": 0.1386057048707651
+        },
+        "positiva": {
+          "soporte": 39396,
+          "precision": 0.8927354211952876,
+          "recall": 0.8444004467458626,
+          "f1": 0.867895485200694
+        }
+      }
+    }
+  },
+  "I1__dl_bert_gpu": {
+    "instancia": "I1",
+    "modelo": "dl_bert_gpu",
+    "n_eval": 50000,
+    "matriz_confusion": {
+      "negativa": {
+        "negativa": 5983,
+        "neutral": 770,
+        "positiva": 248
+      },
+      "neutral": {
+        "negativa": 1337,
+        "neutral": 1574,
+        "positiva": 692
+      },
+      "positiva": {
+        "negativa": 1701,
+        "neutral": 2574,
+        "positiva": 35121
+      }
+    },
+    "metricas": {
+      "total": 50000,
+      "accuracy": 0.85356,
+      "f1_macro": 0.6823920269434552,
+      "por_clase": {
+        "negativa": {
+          "soporte": 7001,
+          "precision": 0.6632302405498282,
+          "recall": 0.8545922011141266,
+          "f1": 0.7468480838846586
+        },
+        "neutral": {
+          "soporte": 3603,
+          "precision": 0.3200488003253355,
+          "recall": 0.43685817374410213,
+          "f1": 0.36944020654852716
+        },
+        "positiva": {
+          "soporte": 39396,
+          "precision": 0.9739330578741576,
+          "recall": 0.8914864453243985,
+          "f1": 0.9308877903971798
+        }
+      }
+    }
+  },
+  "I1__dl_bert_cpu": {
+    "instancia": "I1",
+    "modelo": "dl_bert_cpu",
+    "n_eval": 1000,
+    "matriz_confusion": {
+      "negativa": {
+        "negativa": 124,
+        "neutral": 14,
+        "positiva": 2
+      },
+      "neutral": {
+        "negativa": 24,
+        "neutral": 33,
+        "positiva": 15
+      },
+      "positiva": {
+        "negativa": 28,
+        "neutral": 66,
+        "positiva": 694
+      }
+    },
+    "metricas": {
+      "total": 1000,
+      "accuracy": 0.851,
+      "f1_macro": 0.6891725056982908,
+      "por_clase": {
+        "negativa": {
+          "soporte": 140,
+          "precision": 0.7045454545454546,
+          "recall": 0.8857142857142857,
+          "f1": 0.7848101265822784
+        },
+        "neutral": {
+          "soporte": 72,
+          "precision": 0.2920353982300885,
+          "recall": 0.4583333333333333,
+          "f1": 0.3567567567567568
+        },
+        "positiva": {
+          "soporte": 788,
+          "precision": 0.9760900140646976,
+          "recall": 0.8807106598984772,
+          "f1": 0.9259506337558373
+        }
+      }
+    }
+  }
+}
