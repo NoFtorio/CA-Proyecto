@@ -8,7 +8,7 @@ Proyecto académico de **Cómputo Avanzado** sobre análisis masivo de texto del
 
 El pipeline procesa archivos JSONL por bloques mediante particionado por rangos de bytes alineados a salto de línea (`\n`), ejecutando limpieza léxica, clasificación de sentimientos por diccionario, conteo de 1-, 2- y 3-gramas, análisis de polaridad sobre 7 aspectos del dominio y tendencias temporales.
 
-De forma aislada, el directorio `anexo_ml/` incluye un experimento comparativo en memoria sobre la subtarea de polaridad en el 100% de `I1` (50,000 reseñas), contrastando variantes léxicas frente al Transformer preentrenado `nlptown/bert-base-multilingual-uncased-sentiment` (GPU RTX 3050 Ti y CPU en muestra estratificada de 1,000 reseñas). *(Se descartó realizar fine-tuning con DistilBERT por relación costo/beneficio y enfoque de la asignatura.)*
+De forma aislada, el directorio `anexo_ml/` incluye un experimento comparativo en memoria sobre la subtarea de polaridad en el 100% de `I1` (50,000 reseñas), contrastando variantes léxicas frente al Transformer preentrenado `nlptown/bert-base-multilingual-uncased-sentiment` (GPU RTX 3050 Ti y CPU en muestra estratificada de 1,000 reseñas).
 
 ---
 
