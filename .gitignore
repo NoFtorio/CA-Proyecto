@@ -11,7 +11,8 @@ data/raw/
 data/instances/*.jsonl
 !data/instances/I1_electronics_50k.jsonl
 
-# Pesos/caches temporales de Deep Learning y notas internas
+# Archivos locales del editor y caches temporales
+.vscode/
 anexo_ml/modelos/
 hf_cache/
 CONTEXTO_AGENTE.md
