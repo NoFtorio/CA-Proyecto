@@ -33,8 +33,7 @@ CA-Proyecto/
 │       ├── construir_recursos_lexicos.py   # Generación y congelado de stopwords (NLTK) y lexicón (VADER)
 │       ├── explorar_ngramas_i1.py          # Sondeo exploratorio en I1 para curación de aspectos
 │       └── congelar_aspectos.py            # Validación y sellado de aspectos_electronics.json
-├── configuracion/
-│   └── config_experimento.json             # Parámetros de referencia del diseño experimental
+│
 ├── recursos/                               # Recursos léxicos congelados y sellados (SHA-256)
 │   ├── stopwords_en.txt                    # 195 stopwords NLTK (excluyendo not, no, nor, never)
 │   ├── lexicon_sentimiento.json            # 7,206 términos VADER escalados ×10 a enteros [-39, +34]
@@ -57,7 +56,7 @@ CA-Proyecto/
 │   └── benchmark_resumen.csv               # Promedios, std, desglose por fase, speedup y eficiencia
 ├── informe/
 │   └── figuras/                            # 11 gráficas en alta resolución (240 DPI)
-│       ├── 01_tiempos_ejecucion.png
+│       ├── 01_tiempos_ejecucion.png 
 │       ├── 02_speedup.png
 │       ├── 02b_speedup_desglosado_modelos.png
 │       ├── 03_eficiencia.png
