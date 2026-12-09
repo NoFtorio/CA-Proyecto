@@ -1,0 +1,6 @@
+# Dependencias externas del anexo comparativo (anexo_ml/benchmark_dl.py y anexo_ml/graficas_dl.py)
+# Para aceleración en GPU NVIDIA, instalar `torch` con el índice CUDA correspondiente a tu driver.
+torch>=2.1.0
+transformers>=4.36.0
+matplotlib>=3.8.0
+numpy>=1.26.0
