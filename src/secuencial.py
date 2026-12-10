@@ -12,7 +12,6 @@ def ejecutar_secuencial(
     carpeta_recursos: str | Path = "recursos",
     tamano_bloque: int = 5000,
 ) -> tuple[dict, dict]:
-    """Procesa todo el archivo en un solo proceso y devuelve (resultado, tiempos)."""
     t_inicio = time.perf_counter()
 
     recursos = cargar_recursos(carpeta_recursos)

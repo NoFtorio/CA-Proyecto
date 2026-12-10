@@ -14,35 +14,29 @@ def ejecutar_mpi(
     carpeta_recursos: str | Path = "recursos",
     tamano_bloque: int = 5000,
 ) -> tuple[dict | None, dict]:
-    """
-    Ejecutor MPI v1 (clásico, alineado a la guía):
-      1. `comm.scatter` : Rank 0 reparte los rangos (inicio, fin).
-      2. Trabajo local  : Cada rank lee su rango y analiza sus bloques midiendo I/O y cómputo.
-      3. `comm.reduce`  : Suma el total de reseñas (MPI.SUM) y obtiene tiempos máximos (MPI.MAX).
-      4. `comm.gather`  : Reúne los acumuladores con diccionarios dinámicos en Rank 0.
-      5. Rank 0 combina los parciales y devuelve (resultado_final, tiempos_dict).
-    """
+ 
     comm = MPI.COMM_WORLD
     rank = comm.Get_rank()
     size = comm.Get_size()
+    
 
-    # 1. Sincronizar todos los procesos antes de iniciar el cronómetro
+    # Sincronizar todos los procesos antes de iniciar el cronómetro
     comm.Barrier()
     t_total_ini = MPI.Wtime()
 
     recursos = cargar_recursos(carpeta_recursos)
     parcial = crear_acumulador(list(recursos["aspectos"].keys()))
 
-    # 2. Solo rank 0 calcula los rangos; en los demás debe existir como None
+    # Rank 0 reparte los rangos (inicio, fin)
     if rank == 0:
         rangos = calcular_rangos(ruta_archivo, size)
     else:
         rangos = None
 
-    # 3. Repartir un rango (inicio, fin) a cada proceso
+    # Cada rank lee su rango y analiza sus bloques
     ini, fin = comm.scatter(rangos, root=0)
 
-    # 4. Trabajo local midiendo lectura (I/O) y cómputo por separado
+    # Lectura (I/O) y cómputo por separado
     t_lectura_local = 0.0
     t_computo_local = 0.0
 
@@ -57,21 +51,21 @@ def ejecutar_mpi(
         t_marca = MPI.Wtime()
     t_lectura_local += MPI.Wtime() - t_marca
 
-    # 5. Fase de comunicación y agregación
+    # Comunicación y agregación
     t_comm_ini = MPI.Wtime()
 
-    # 5a. REDUCE donde realmente corresponde: obtener el cuello de botella (máximo) entre ranks
+    # obtener el cuello de botella (máximo) entre ranks
     t_lectura_max = comm.reduce(t_lectura_local, op=MPI.MAX, root=0)
     t_computo_max = comm.reduce(t_computo_local, op=MPI.MAX, root=0)
 
-    # 5b. GATHER para recolectar los acumuladores completos con diccionarios dinámicos
+    # Recolectar los acumuladores completos con diccionarios dinámicos
     parciales = comm.gather(parcial, root=0)
 
-    # 6. Solo rank 0 combina los parciales y arma el diccionario de tiempos
+    # Rank 0 combina los parciales y arma el diccionario de tiempos
     if rank == 0:
         assert parciales is not None
 
-        # Adopta el diccionario de Rank 0 en O(1) en lugar de copiarlo a un `base` vacío
+        # Adopta el diccionario de Rank 0 en  en lugar de copiarlo 
         base = parciales[0]
         for resultado_parcial in parciales[1:]:
             combinar_resultados(base, resultado_parcial)
